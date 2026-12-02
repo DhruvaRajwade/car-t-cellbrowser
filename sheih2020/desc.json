@@ -1,0 +1,12 @@
+{
+  "title": "Sheih 2020 · B-cell cancers, CD8+ CAR+ cells",
+  "abstract": "T cells of the shared types (CD4 naive/CM, CD4 effector/EM, Treg, CD8 naive/CM, CD8 effector/EM) passing the per-condition quality filter, 33,000 cells subsampled evenly over sample types. Genes: the 3,000 most variable here plus the markers used in the analysis (3,044 in total), log of counts per 10,000 + 1. Clone-informed states: 8 states defined on Haradhvala clones and mapped to every study.",
+  "paper_url": "https://doi.org/10.1038/s41467-019-13880-1 Sheih et al., Nature Communications 11:219, 2020",
+  "geo_series": "GSE125881",
+  "inDir": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/sheih2020",
+  "coordFiles": [
+    "UMAP_this_study.coords.tsv.gz",
+    "UMAP_Harmony_on_sample_batch.coords.tsv.gz"
+  ],
+  "matrixFile": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/site/sheih2020/matrix.mtx.gz"
+}

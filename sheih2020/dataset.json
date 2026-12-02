@@ -1,0 +1,606 @@
+{
+  "fileVersions": {
+    "inMeta": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/sheih2020/meta.tsv",
+      "md5": "55e60d5943",
+      "size": 7575255,
+      "mtime": "2026-12-02 13:10:43"
+    },
+    "outMeta": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/site/sheih2020/meta.tsv",
+      "md5": "25586bbe34",
+      "size": 6354241,
+      "mtime": "2026-12-02 13:10:44"
+    },
+    "inMatrix": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/sheih2020/matrix.mtx.gz",
+      "md5": "e396849b4b",
+      "size": 144598421,
+      "mtime": "2026-12-02 13:10:40"
+    },
+    "barcodes": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/sheih2020/barcodes.tsv.gz",
+      "md5": "b2f26ff648",
+      "size": 145269,
+      "mtime": "2026-12-02 13:05:42"
+    },
+    "features": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/sheih2020/features.tsv.gz",
+      "md5": "1a51099b8a",
+      "size": 10496,
+      "mtime": "2026-12-02 13:05:42"
+    },
+    "exprMatrix": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/site/sheih2020/exprMatrix.json",
+      "md5": "0633d0dd7e",
+      "size": 85492,
+      "mtime": "2026-12-02 13:11:34"
+    },
+    "outMatrix": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/site/sheih2020/matrix.mtx.gz",
+      "md5": "e396849b4b",
+      "size": 144598421,
+      "mtime": "2026-12-02 13:10:46"
+    },
+    "desc": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/sheih2020/desc.conf",
+      "md5": "e5d311c6b8",
+      "size": 603,
+      "mtime": "2026-12-02 13:10:43"
+    },
+    "conf": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/sheih2020/cellbrowser.conf",
+      "md5": "73f0e79ae2",
+      "size": 1448,
+      "mtime": "2026-12-02 13:10:43"
+    }
+  },
+  "sampleCount": 33000,
+  "matrixWasFiltered": false,
+  "metaFields": [
+    {
+      "name": "cellId",
+      "label": "cellId",
+      "type": "uniqueString",
+      "maxSize": 23,
+      "diffValCount": 33000,
+      "md5": "69c64c57cb"
+    },
+    {
+      "name": "Sampletype",
+      "label": "Sample type",
+      "type": "enum",
+      "valCounts": [
+        [
+          "after infusion, CD8+ CAR+ sorted",
+          19509
+        ],
+        [
+          "infusion product, CD8+ CAR+ sort",
+          13491
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 2,
+      "md5": "e32254ccac"
+    },
+    {
+      "name": "Sampleclass",
+      "label": "Sample class",
+      "type": "enum",
+      "valCounts": [
+        [
+          "after infusion: CAR+ sorted",
+          19509
+        ],
+        [
+          "infusion product",
+          13491
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 2,
+      "md5": "333509ebc0"
+    },
+    {
+      "name": "Patient",
+      "label": "Patient",
+      "type": "enum",
+      "valCounts": [
+        [
+          "NHL-6",
+          11151
+        ],
+        [
+          "CLL-1",
+          10259
+        ],
+        [
+          "CLL-2",
+          6213
+        ],
+        [
+          "NHL-7",
+          5377
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 4,
+      "md5": "e95b8e02c0"
+    },
+    {
+      "name": "Day",
+      "label": "Day",
+      "arrType": "float32",
+      "type": "float",
+      "diffValCount": 10,
+      "md5": "2c25107417"
+    },
+    {
+      "name": "CloneMinusinformedstate",
+      "label": "Clone-informed state",
+      "type": "enum",
+      "valCounts": [
+        [
+          "CD8 GZMK+ memory",
+          5867
+        ],
+        [
+          "CD8 cytotoxic",
+          5548
+        ],
+        [
+          "IL-2-driven CD4/CD8",
+          4895
+        ],
+        [
+          "CD8 activated",
+          4386
+        ],
+        [
+          "CD4 naive/CM",
+          3896
+        ],
+        [
+          "CD4 activated",
+          3330
+        ],
+        [
+          "CD4 IL7R+ memory",
+          2925
+        ],
+        [
+          "NK-like T",
+          2153
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 8,
+      "md5": "d1228c0d68"
+    },
+    {
+      "name": "CellTypisttypecorrected",
+      "label": "CellTypist type (corrected)",
+      "type": "enum",
+      "valCounts": [
+        [
+          "CD8 effector/EM",
+          26146
+        ],
+        [
+          "CD4 effector/EM",
+          4719
+        ],
+        [
+          "Treg",
+          1407
+        ],
+        [
+          "CD4 naive/CM",
+          428
+        ],
+        [
+          "CD8 naive/CM",
+          300
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 5,
+      "md5": "5cd8ec005b"
+    },
+    {
+      "name": "ProjecTILsstate",
+      "label": "ProjecTILs state",
+      "type": "enum",
+      "valCounts": [
+        [
+          "CD8.TEX",
+          12383
+        ],
+        [
+          "not T (outside gates)",
+          5979
+        ],
+        [
+          "CD8.CM",
+          4800
+        ],
+        [
+          "CD8.EM",
+          4532
+        ],
+        [
+          "CD8.TEMRA",
+          3873
+        ],
+        [
+          "CD8.TPEX",
+          393
+        ],
+        [
+          "CD4.CTL_GNLY",
+          336
+        ],
+        [
+          "CD4.Memory",
+          234
+        ],
+        [
+          "CD4.CTL_EOMES",
+          227
+        ],
+        [
+          "CD4.CTL_Exh",
+          179
+        ],
+        [
+          "CD4.Th17",
+          24
+        ],
+        [
+          "CD4.Tfh",
+          15
+        ],
+        [
+          "CD8.NaiveLike",
+          11
+        ],
+        [
+          "CD4.NaiveLike",
+          10
+        ],
+        [
+          "CD4.Treg",
+          4
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 15,
+      "md5": "2df2550683"
+    },
+    {
+      "name": "Markergating",
+      "label": "Marker gating",
+      "type": "enum",
+      "valCounts": [
+        [
+          "CD4 other",
+          7796
+        ],
+        [
+          "CD8 GZMK+ memory",
+          6201
+        ],
+        [
+          "CD8 cytotoxic effector",
+          5489
+        ],
+        [
+          "CD8 other",
+          4279
+        ],
+        [
+          "Treg",
+          3070
+        ],
+        [
+          "CD8 naive/CM",
+          2352
+        ],
+        [
+          "CD4 naive/CM",
+          1217
+        ],
+        [
+          "CD4 GZMK+ memory",
+          880
+        ],
+        [
+          "CD8 activated",
+          650
+        ],
+        [
+          "CD4 activated",
+          438
+        ],
+        [
+          "gd T",
+          292
+        ],
+        [
+          "CD4 cytotoxic effector",
+          255
+        ],
+        [
+          "MAIT",
+          81
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 13,
+      "md5": "5fef7cb51d"
+    },
+    {
+      "name": "Geneprogram",
+      "label": "Gene program",
+      "type": "enum",
+      "valCounts": [
+        [
+          "LRRN3/CISH/CAPG",
+          7950
+        ],
+        [
+          "NR4A2/ENC1/RGS1",
+          6395
+        ],
+        [
+          "FCGR3A/GZMH/ADGRG1",
+          6100
+        ],
+        [
+          "IL17RB/TNFRSF4/IL13",
+          4923
+        ],
+        [
+          "GZMK/CCL5/HLA-DRB5",
+          4072
+        ],
+        [
+          "NPIPB5/AKNA/MACF1",
+          3560
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 6,
+      "md5": "430067d346"
+    },
+    {
+      "name": "Ownclustersnamed",
+      "label": "Own clusters (named)",
+      "type": "enum",
+      "valCounts": [
+        [
+          "CD4 other",
+          7380
+        ],
+        [
+          "CD8 GZMK+ memory",
+          6661
+        ],
+        [
+          "CD8 naive/CM",
+          6302
+        ],
+        [
+          "Treg",
+          5327
+        ],
+        [
+          "CD8 cytotoxic effector",
+          4165
+        ],
+        [
+          "CD8 other",
+          3165
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 6,
+      "md5": "257cdc0ea8"
+    },
+    {
+      "name": "Genesdetected",
+      "label": "Genes detected",
+      "arrType": "float32",
+      "type": "int",
+      "diffValCount": 4189,
+      "md5": "9dd8aee0e3"
+    },
+    {
+      "name": "UMIs",
+      "label": "UMIs",
+      "arrType": "float32",
+      "type": "float",
+      "diffValCount": 12086,
+      "md5": "9b7467aef0"
+    },
+    {
+      "name": "Percmitochondrial",
+      "label": "% mitochondrial",
+      "arrType": "float32",
+      "type": "float",
+      "diffValCount": 1782,
+      "md5": "a459b78264"
+    }
+  ],
+  "matrixArrType": "Float32",
+  "labelField": "Clone-informed state",
+  "coords": [
+    {
+      "name": "coords_0",
+      "shortLabel": "UMAP, this study",
+      "md5": "1c12a595a8",
+      "gzip": true,
+      "minX": -5.741759,
+      "maxX": 18.322206,
+      "minY": -2.6025357,
+      "maxY": 18.195433,
+      "type": "Float32",
+      "textFname": "UMAP_this_study.coords.tsv.gz",
+      "labelMd5": "d41d8cd98f"
+    },
+    {
+      "name": "coords_1",
+      "shortLabel": "UMAP, Harmony on sample batch",
+      "md5": "11c26d2c79",
+      "gzip": true,
+      "minX": -6.065938,
+      "maxX": 11.314074,
+      "minY": -2.748146,
+      "maxY": 14.653378,
+      "type": "Float32",
+      "textFname": "UMAP_Harmony_on_sample_batch.coords.tsv.gz",
+      "labelMd5": "d41d8cd98f"
+    }
+  ],
+  "hasFiles": [
+    "datasetDesc"
+  ],
+  "topMarkers": {
+    "CD4 IL7R+ memory": [
+      "GAPDH",
+      "MIF",
+      "TPI1",
+      "FXYD5",
+      "IL32"
+    ],
+    "CD4 activated": [
+      "GAPDH",
+      "ENO1",
+      "TPI1",
+      "MIF",
+      "PKM"
+    ],
+    "CD4 naive/CM": [
+      "MALAT1",
+      "MT-ND3",
+      "MTRNR2L12",
+      "MT-ATP6",
+      "MT-ND1"
+    ],
+    "CD8 GZMK+ memory": [
+      "GZMK",
+      "NKG7",
+      "CST7",
+      "CD27",
+      "CD74"
+    ],
+    "CD8 activated": [
+      "RPS26",
+      "GNLY",
+      "HLA-B",
+      "S100A4",
+      "B2M"
+    ],
+    "CD8 cytotoxic": [
+      "GNLY",
+      "GZMH",
+      "NKG7",
+      "FGFBP2",
+      "CCL5"
+    ],
+    "IL-2-driven CD4/CD8": [
+      "ENO1",
+      "LTB",
+      "TPI1",
+      "LDHA",
+      "GAPDH"
+    ],
+    "NK-like T": [
+      "GAPDH",
+      "TPI1",
+      "MIF",
+      "IL32",
+      "ENO1"
+    ]
+  },
+  "markers": [
+    {
+      "name": "markers_0",
+      "shortLabel": "Cluster Markers",
+      "clusterList": [
+        "CD4 IL7R+ memory",
+        "CD4 activated",
+        "CD4 naive/CM",
+        "CD8 GZMK+ memory",
+        "CD8 activated",
+        "CD8 cytotoxic",
+        "IL-2-driven CD4/CD8",
+        "NK-like T"
+      ]
+    }
+  ],
+  "quickGenes": [
+    [
+      "CD4"
+    ],
+    [
+      "CD8A"
+    ],
+    [
+      "CCR7"
+    ],
+    [
+      "SELL"
+    ],
+    [
+      "TCF7"
+    ],
+    [
+      "IL7R"
+    ],
+    [
+      "GZMK"
+    ],
+    [
+      "GZMB"
+    ],
+    [
+      "PRF1"
+    ],
+    [
+      "CX3CR1"
+    ],
+    [
+      "KLRD1"
+    ],
+    [
+      "FOXP3"
+    ],
+    [
+      "IL2RA"
+    ],
+    [
+      "HLA-DRA"
+    ],
+    [
+      "MKI67"
+    ],
+    [
+      "PDCD1"
+    ],
+    [
+      "TOX"
+    ],
+    [
+      "TRDC"
+    ]
+  ],
+  "shortLabel": "Sheih 2020 · B-cell cancers, CD8+ CAR+ cells",
+  "defColorField": "Clone-informed state",
+  "dotplotCache": "dotplotCache.json",
+  "name": "sheih2020",
+  "firstBuildTime": "2026-12-02T14:11:35.655692",
+  "lastBuildTime": "2026-12-02T14:11:35.655702",
+  "md5": "8fdd45e7a5"
+}

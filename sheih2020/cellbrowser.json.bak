@@ -1,0 +1,30 @@
+{
+  "name": "sheih2020",
+  "shortLabel": "Sheih 2020 · B-cell cancers, CD8+ CAR+ cells",
+  "exprMatrix": "matrix.mtx.gz",
+  "meta": "meta.tsv",
+  "geneIdType": "auto",
+  "defColorField": "Clone-informed state",
+  "labelField": "Clone-informed state",
+  "enumFields": [
+    "Clone-informed state"
+  ],
+  "coords": [
+    {
+      "file": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/sheih2020/umap_own_coords.tsv",
+      "shortLabel": "UMAP, this study"
+    },
+    {
+      "file": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/sheih2020/umap_harmony_coords.tsv",
+      "shortLabel": "UMAP, Harmony on sample batch"
+    }
+  ],
+  "markers": [
+    {
+      "file": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/sheih2020/markers.tsv",
+      "shortLabel": "Cluster Markers"
+    }
+  ],
+  "quickGenesFile": "quickGenes.tsv",
+  "inDir": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/sheih2020"
+}
