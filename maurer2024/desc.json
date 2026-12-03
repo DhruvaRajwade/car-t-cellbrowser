@@ -1,0 +1,12 @@
+{
+  "title": "Maurer 2024 · lymphoma, axi-cel",
+  "abstract": "T cells of the shared types (CD4 naive/CM, CD4 effector/EM, Treg, CD8 naive/CM, CD8 effector/EM) passing the per-condition quality filter, 33,000 cells subsampled evenly over sample types. Genes: the 3,000 most variable here plus the markers used in the analysis (3,033 in total), log of counts per 10,000 + 1. Clone-informed states: 4 CD8 and 4 CD4 states, built within each lineage on Haradhvala clones and mapped to every study.",
+  "paper_url": "https://doi.org/10.1182/blood.2024024381 Maurer et al., Blood 144:2490–2502, 2024",
+  "geo_series": "GSE273170",
+  "inDir": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/maurer2024",
+  "coordFiles": [
+    "UMAP_this_study.coords.tsv.gz",
+    "UMAP_Harmony_on_sample_batch.coords.tsv.gz"
+  ],
+  "matrixFile": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/site/maurer2024/matrix.mtx.gz"
+}
