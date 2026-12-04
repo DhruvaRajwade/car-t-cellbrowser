@@ -1,99 +1,181 @@
 <!doctype html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" /><meta http-equiv="Pragma" content="no-cache" /><meta http-equiv="Expires" content="0" /><title>UCSC Cell Browser</title>
-<link rel="stylesheet" href="ext/jquery-ui-1.12.1.css?c4a88ec0cb">
-<link rel="stylesheet" href="ext/spectrum-1.8.0.css?66a13d52ed">
-<link rel="stylesheet" href="ext/jquery.contextMenu.css?7ddc26344e">
-<link rel="stylesheet" href="ext/slick.grid.css?88f28e8c82">
-<link rel="stylesheet" href="ext/slick.examples.css?b0f79f99d7">
-<link rel="stylesheet" href="ext/jquery.tipsy.1.0.3.min.css?318f97bdd6">
-<link rel="stylesheet" href="ext/bootstrap.min.css?433db1e05c">
-<link rel="stylesheet" href="ext/introjs.2.4.0.min.css?fbc96847c6">
-<link rel="stylesheet" href="ext/bootstrap-submenu.min.css?00ebbcfbb8">
-<link rel="stylesheet" href="ext/bootstrap-dropmenu.min.css?0d5b7c839a">
-<link rel="stylesheet" href="ext/googleMaterialIcons.css?bdf9041572">
-<link rel="stylesheet" href="ext/chosen.1.8.2.min.css?5159e24a6e">
-<link rel="stylesheet" href="ext/select2.4.0.4.min.css?d44571114a">
-<link rel="stylesheet" href="ext/selectize.bootstrap3.css?b56701547c">
-<link rel="stylesheet" href="ext/OverlayScrollbars.min.css?42d7623e3e">
-<link rel="stylesheet" href="ext/theme.bootstrap_3.css?fb00dd3f13">
-<link rel="stylesheet" href="css/cellBrowser.css?77353dc46a">
-<script src="js/cellBrowser.js?9a38a940b4"></script>
-<script src="js/cbData.js?c3f556a7a4"></script>
-<script src="js/maxPlot.js?2c4b93549f"></script>
-<script src="js/maxHeat.js?baccdb1025"></script>
-<script src="ext/FileSaver.1.1.20151003.min.js?2b3d66a7b7"></script>
-<script src="ext/jquery.3.1.1.min.js?e071abda8f"></script>
-<script src="ext/palette.js?78a4a9d0f4"></script>
-<script src="ext/spectrum.min.js?814f8f4f3a"></script>
-<script src="ext/jsurl2.js?c336fe5d8d"></script>
-<script src="ext/chosen.jquery.min.js?198860be17"></script>
-<script src="ext/mousetrap.min.js?2d8a3d9435"></script>
-<script src="ext/jquery.contextMenu.js?40f866964c"></script>
-<script src="ext/jquery.ui.position.min.js?b18116ea0f"></script>
-<script src="ext/jquery.tipsy.min.js?6f3bde6c7f"></script>
-<script src="ext/intro.min.js?c6e30e1984"></script>
-<script src="ext/papaparse.min.js?e4b798c305"></script>
-<script src="ext/bootstrap.min.js?5869c96cc8"></script>
-<script src="ext/bootstrap-submenu.js?b90795f435"></script>
-<script src="ext/pako_inflate.min.js?7cf7c10567"></script>
-<script src="ext/FastBitSet.js?85a97b6431"></script>
-<script src="ext/hamster.js?d971604ef9"></script>
-<script src="ext/split.js?6eaebd8a6f"></script>
-<script src="ext/normalizeWheel.js?e356584ed2"></script>
-<script src="ext/Chart.bundle.min.js?857fc46bdc"></script>
-<script src="ext/chartjs-chart-box-and-violin-plot.js?2f0b968367"></script>
-<script>
-  $.fn.bsButton = $.fn.button.noConflict();
-  $.fn.bsTooltip = $.fn.tooltip.noConflict();
-</script>
-<script src="ext/jquery-ui.min.js?0a497d4661"></script>
-<script src="ext/select2.min.js?5f3d972dba"></script>
-<script src="ext/selectize.js?8f2e82aa2f"></script>
-<script src="ext/jquery.sparkline.min.js?56be28a164"></script>
-<script src="ext/jquery.overlayScrollbars.min.js?6ff0d68933"></script>
-<script src="ext/jquery.event.drag-2.3.0.js?4c64b2e6a0"></script>
-<script src="ext/jquery.tablesorter.js?8461d05d01"></script>
-<script src="ext/jquery.tablesorter.widgets.js?5593f81476"></script>
-<script src="ext/lz-string.js?0da1a79b20"></script>
-<script src="ext/slick.core.js?773c35f16f"></script>
-<script src="ext/slick.cellrangedecorator.js?2c81dc6d9e"></script>
-<script src="ext/slick.cellrangeselector.js?9644c6fe37"></script>
-<script src="ext/slick.cellselectionmodel.js?c4717ba900"></script>
-<script src="ext/slick.editors.js?1a8c0558f8"></script>
-<script src="ext/slick.formatters.js?f9f6d44cb1"></script>
-<script src="ext/slick.grid.js?5f6cff6f9f"></script>
-<script src="ext/tiny-queue.js?85706fbfe8"></script>
-<script src="ext/science.v1.js?56ca666d46"></script>
-<script src="ext/reorder.v1.js?57c1c948af"></script>
-<script src="ext/scaleColorPerceptual.js?2f397ef6f3"></script>
-<script src="ext/drawImage-clipper.js?686b8bd043"></script>
-<script src="ext/minisearch.min.js?65e1e462e3"></script>
-<script async defer src="https://cells.ucsc.edu/js/cbTrackUsage.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAR T-cell browser</title>
+<meta name="description" content="Single-cell RNA and T-cell receptor data of CAR T cells from six public studies, from blood before manufacture to blood after infusion.">
+<script>if (/[?&]ds=/.test(location.search)) location.replace("browser.html" + location.search + location.hash);</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/home.css">
 </head>
 <body>
+<header class="site-header"><nav class="nav-shell">
+  <a class="brand" href="#top"><span class="brand-mark"></span>CAR T-cell browser</a>
+  <div class="nav-links"><a href="#studies">Studies</a><a href="#states">States</a><a href="#response">Response</a><a href="#data">Data</a><a href="browser.html">Browser</a></div>
+</nav></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-glow glow-left"></div><div class="hero-glow glow-right"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="kicker"><span class="kicker-dot"></span>Single-cell RNA and T-cell receptors</p>
+      <h1>CAR T cells,<br><span class="grad">six studies</span></h1>
+      <p class="subtitle">Blood before manufacture, the infusion product and blood after infusion, with the same cell types and states in every study.</p>
+      <div class="buttons"><a class="button button-dark" href="browser.html">Open the browser</a><a class="button button-light" href="#studies">Choose a study</a></div>
+    </div>
+    <div class="hero-art"><div class="hero-ring"></div><div class="hero-disc"></div>
+      <img src="img/hero_umap.png" alt="Haradhvala 2022 T cells, UMAP coloured by working state"><span class="chip-float" style="background:#e6550d;right:2%;top:30%;transform:rotate(14deg)"></span><span class="chip-float" style="background:#3182bd;left:4%;bottom:22%;transform:rotate(9deg)"></span><span class="chip-float" style="background:#c7a20a;right:22%;bottom:3%;transform:rotate(-8deg)"></span><span class="chip-float" style="background:#31a354;left:16%;top:4%;transform:rotate(-12deg)"></span></div>
+  </div>
+</section>
+
+<section class="section band">
+  <div class="container">
+    <p class="kicker">In this browser</p>
+    <h2>One layout for six studies.</h2>
+    <p class="lead">Each study keeps its own UMAP. Cell types, states and clones are computed the same way in every study, so a colour means the same thing everywhere.</p>
+    <div class="stat-row">
+      <div class="stat"><strong>6</strong><span>studies</span></div>
+      <div class="stat"><strong>64</strong><span>patients</span></div>
+      <div class="stat"><strong>0.58M</strong><span>T cells analysed</span></div>
+      <div class="stat"><strong>8</strong><span>working states</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="studies">
+  <div class="container">
+    <div class="heading"><p class="kicker">Studies</p><h2>Pick a study.</h2>
+      <p>198k cells in the browser, sampled evenly over sample types; counts are cells and patients in the analysis.</p></div>
+    <div class="study-grid">
+<article class="study-card">
+  <div class="study-top"><h3>Haradhvala 2022</h3><span class="tag">T-cell receptors</span></div>
+  <p class="study-sub">lymphoma, axi-cel and tisa-cel</p>
+  <dl class="study-nums"><div><dt>cells</dt><dd>246,014</dd></div><div><dt>patients</dt><dd>32</dd></div><div><dt>in browser</dt><dd>33k</dd></div></dl>
+  <div class="chips"><span class="chip"><i style="background:#1B9E77"></i>before manufacture</span><span class="chip"><i style="background:#9ca3af"></i>before infusion (day −5 / 0)</span><span class="chip"><i style="background:#362FD9"></i>infusion product</span><span class="chip"><i style="background:#E63946"></i>after infusion: CAR+ sorted</span><span class="chip"><i style="background:#f4a261"></i>after infusion: CAR− sorted</span><span class="chip"><i style="background:#b5523b"></i>after infusion: unsorted blood</span></div>
+  <div class="study-links"><a class="button button-dark" href="browser.html?ds=haradhvala2022">Open in browser</a>
+  <a class="link" href="https://doi.org/10.1038/s41591-022-01959-0">Paper</a><a class="link" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE197268">GSE197268</a></div>
+</article>
+<article class="study-card">
+  <div class="study-top"><h3>Maurer 2024</h3><span class="tag">T-cell receptors</span></div>
+  <p class="study-sub">lymphoma, axi-cel</p>
+  <dl class="study-nums"><div><dt>cells</dt><dd>41,289</dd></div><div><dt>patients</dt><dd>10</dd></div><div><dt>in browser</dt><dd>33k</dd></div></dl>
+  <div class="chips"><span class="chip"><i style="background:#1B9E77"></i>before manufacture</span><span class="chip"><i style="background:#362FD9"></i>infusion product</span><span class="chip"><i style="background:#b5523b"></i>after infusion: unsorted blood</span></div>
+  <div class="study-links"><a class="button button-dark" href="browser.html?ds=maurer2024">Open in browser</a>
+  <a class="link" href="https://doi.org/10.1182/blood.2024024381">Paper</a><a class="link" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE273170">GSE273170</a></div>
+</article>
+<article class="study-card">
+  <div class="study-top"><h3>Sheih 2020</h3></div>
+  <p class="study-sub">B-cell cancers, CD8+ CAR+ cells</p>
+  <dl class="study-nums"><div><dt>cells</dt><dd>52,780</dd></div><div><dt>patients</dt><dd>4</dd></div><div><dt>in browser</dt><dd>33k</dd></div></dl>
+  <div class="chips"><span class="chip"><i style="background:#362FD9"></i>infusion product</span><span class="chip"><i style="background:#E63946"></i>after infusion: CAR+ sorted</span></div>
+  <div class="study-links"><a class="button button-dark" href="browser.html?ds=sheih2020">Open in browser</a>
+  <a class="link" href="https://doi.org/10.1038/s41467-019-13880-1">Paper</a><a class="link" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125881">GSE125881</a></div>
+</article>
+<article class="study-card">
+  <div class="study-top"><h3>Cao 2025</h3><span class="tag">T-cell receptors</span></div>
+  <p class="study-sub">lymphoma, axi-cel</p>
+  <dl class="study-nums"><div><dt>cells</dt><dd>67,943</dd></div><div><dt>patients</dt><dd>7</dd></div><div><dt>in browser</dt><dd>33k</dd></div></dl>
+  <div class="chips"><span class="chip"><i style="background:#362FD9"></i>infusion product</span><span class="chip"><i style="background:#E63946"></i>after infusion: CAR+ sorted</span></div>
+  <div class="study-links"><a class="button button-dark" href="browser.html?ds=cao2025">Open in browser</a>
+  <a class="link" href="https://doi.org/10.1038/s41467-025-59298-w">Paper</a><a class="link" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE207192">GSE207192</a></div>
+</article>
+<article class="study-card">
+  <div class="study-top"><h3>Wang 2023</h3></div>
+  <p class="study-sub">lymphoma, tandem CD19/CD20 CAR</p>
+  <dl class="study-nums"><div><dt>cells</dt><dd>50,920</dd></div><div><dt>patients</dt><dd>6</dd></div><div><dt>in browser</dt><dd>33k</dd></div></dl>
+  <div class="chips"><span class="chip"><i style="background:#1B9E77"></i>before manufacture</span><span class="chip"><i style="background:#362FD9"></i>infusion product</span></div>
+  <div class="study-links"><a class="button button-dark" href="browser.html?ds=wang2023">Open in browser</a>
+  <a class="link" href="https://doi.org/10.1038/s41392-023-01659-2">Paper</a><a class="link" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE243325">GSE243325</a></div>
+</article>
+<article class="study-card">
+  <div class="study-top"><h3>Geyer 2025</h3></div>
+  <p class="study-sub">AML, CD371 CAR with IL-18</p>
+  <dl class="study-nums"><div><dt>cells</dt><dd>120,623</dd></div><div><dt>patients</dt><dd>5</dd></div><div><dt>in browser</dt><dd>33k</dd></div></dl>
+  <div class="chips"><span class="chip"><i style="background:#1B9E77"></i>before manufacture</span><span class="chip"><i style="background:#362FD9"></i>infusion product</span><span class="chip"><i style="background:#b5523b"></i>after infusion: unsorted blood</span><span class="chip"><i style="background:#e9b4a8"></i>after infusion: lymphocyte sort</span><span class="chip"><i style="background:#8c6d31"></i>AML blasts</span></div>
+  <div class="study-links"><a class="button button-dark" href="browser.html?ds=geyer2025">Open in browser</a>
+  <a class="link" href="https://doi.org/10.1182/blood.2025029532">Paper</a><a class="link" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE294601">GSE294601</a></div>
+</article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft">
+  <div class="container">
+    <div class="heading"><p class="kicker">How to use it</p><h2>Three steps.</h2></div>
+    <ol class="steps">
+      <li><span class="step-n">1</span><h3>Open a study</h3><p>Two layouts: the study's own UMAP and a Harmony UMAP corrected for sample batch.</p></li>
+      <li><span class="step-n">2</span><h3>Colour by a field</h3><p>Sample type, patient, day, product, response, working state, CellTypist type, clone, CAR status.</p></li>
+      <li><span class="step-n">3</span><h3>Search a gene</h3><p>The Gene tab shows expression per cell; Cluster Markers lists the top genes per working state.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="states">
+  <div class="container">
+    <div class="heading"><p class="kicker">Working states</p><h2>Four CD8 and four CD4 states.</h2>
+      <p>Built within each lineage on Haradhvala 2022 clones, so cells of one clone share a state, then mapped to every study. Cell-cycle score removed first.</p></div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>State</th><th>Top markers</th><th>Blood before manufacture</th><th>Infusion product</th><th>CAR+ blood after infusion</th><th>Unsorted blood after infusion</th></tr></thead>
+      <tbody>
+      <tr class="lineage-row"><th colspan="6">CD8</th></tr>
+<tr><th><span class="dot" style="background:#e6550d"></span>CD8 GZMK+ effector</th><td class="markers">NKG7, GZMK, GZMH, GZMA</td><td class="share"><span class="bar" style="width:42%;background:#e6550d"></span><span class="val">17%</span></td><td class="share"><span class="bar" style="width:25%;background:#e6550d"></span><span class="val">10%</span></td><td class="share"><span class="bar" style="width:83%;background:#e6550d"></span><span class="val">33%</span></td><td class="share"><span class="bar" style="width:74%;background:#e6550d"></span><span class="val">29%</span></td></tr>
+<tr><th><span class="dot" style="background:#a50f15"></span>CD8 activated</th><td class="markers">CXCR3, CD27, LEF1, SELL</td><td class="share"><span class="bar" style="width:5%;background:#a50f15"></span><span class="val">2%</span></td><td class="share"><span class="bar" style="width:62%;background:#a50f15"></span><span class="val">25%</span></td><td class="share"><span class="bar" style="width:19%;background:#a50f15"></span><span class="val">8%</span></td><td class="share"><span class="bar" style="width:4%;background:#a50f15"></span><span class="val">2%</span></td></tr>
+<tr><th><span class="dot" style="background:#fdae6b"></span>CD8 naive/memory</th><td class="markers">IL7R, GATA3, TCF7, SELL</td><td class="share"><span class="bar" style="width:20%;background:#fdae6b"></span><span class="val">8%</span></td><td class="share"><span class="bar" style="width:20%;background:#fdae6b"></span><span class="val">8%</span></td><td class="share"><span class="bar" style="width:3%;background:#fdae6b"></span><span class="val">1%</span></td><td class="share"><span class="bar" style="width:14%;background:#fdae6b"></span><span class="val">5%</span></td></tr>
+<tr><th><span class="dot" style="background:#c7a20a"></span>CD8 cytotoxic NK-like</th><td class="markers">KLRD1, CX3CR1, PRF1, NKG7</td><td class="share"><span class="bar" style="width:100%;background:#c7a20a"></span><span class="val">39%</span></td><td class="share"><span class="bar" style="width:9%;background:#c7a20a"></span><span class="val">4%</span></td><td class="share"><span class="bar" style="width:76%;background:#c7a20a"></span><span class="val">30%</span></td><td class="share"><span class="bar" style="width:63%;background:#c7a20a"></span><span class="val">25%</span></td></tr>
+      <tr class="lineage-row"><th colspan="6">CD4</th></tr>
+<tr><th><span class="dot" style="background:#3182bd"></span>CD4 activated</th><td class="markers">IL2RA, HLA-DRA, TNFRSF4, TNF</td><td class="share"><span class="bar" style="width:27%;background:#3182bd"></span><span class="val">7%</span></td><td class="share"><span class="bar" style="width:100%;background:#3182bd"></span><span class="val">27%</span></td><td class="share"><span class="bar" style="width:23%;background:#3182bd"></span><span class="val">6%</span></td><td class="share"><span class="bar" style="width:41%;background:#3182bd"></span><span class="val">11%</span></td></tr>
+<tr><th><span class="dot" style="background:#31a354"></span>CD4 IL7R+ memory</th><td class="markers">IL7R, TNFRSF4, CD28, CD69</td><td class="share"><span class="bar" style="width:27%;background:#31a354"></span><span class="val">7%</span></td><td class="share"><span class="bar" style="width:13%;background:#31a354"></span><span class="val">3%</span></td><td class="share"><span class="bar" style="width:46%;background:#31a354"></span><span class="val">12%</span></td><td class="share"><span class="bar" style="width:40%;background:#31a354"></span><span class="val">11%</span></td></tr>
+<tr><th><span class="dot" style="background:#9ecae1"></span>CD4 naive/CM</th><td class="markers">TCF7, LEF1, IL7R, CCR7</td><td class="share"><span class="bar" style="width:49%;background:#9ecae1"></span><span class="val">13%</span></td><td class="share"><span class="bar" style="width:38%;background:#9ecae1"></span><span class="val">10%</span></td><td class="share"><span class="bar" style="width:12%;background:#9ecae1"></span><span class="val">3%</span></td><td class="share"><span class="bar" style="width:30%;background:#9ecae1"></span><span class="val">8%</span></td></tr>
+<tr><th><span class="dot" style="background:#756bb1"></span>CD4 FOXP3+</th><td class="markers">TNFRSF4, FOXP3, TNFRSF18, IL2RA</td><td class="share"><span class="bar" style="width:22%;background:#756bb1"></span><span class="val">6%</span></td><td class="share"><span class="bar" style="width:48%;background:#756bb1"></span><span class="val">13%</span></td><td class="share"><span class="bar" style="width:24%;background:#756bb1"></span><span class="val">7%</span></td><td class="share"><span class="bar" style="width:31%;background:#756bb1"></span><span class="val">8%</span></td></tr>
+      </tbody></table></div>
+    <p class="note">Share: mean over samples of each type, all studies with that type; bars scaled to the largest share. Markers: highest median z-score within study.</p>
+  </div>
+</section>
+
+<section class="section section-soft" id="response">
+  <div class="container">
+    <div class="heading"><p class="kicker">Products and response</p><h2>What in the product goes with response?</h2>
+      <p>Gene programs shared across studies, scored per product. Yu 2025 has products only and is not in the browser.</p></div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Product feature</th><th>Haradhvala 2022 <span style='text-transform:none;letter-spacing:0'>(30 products)</span></th><th>Yu 2025 <span style='text-transform:none;letter-spacing:0'>(57 products)</span></th><th>Both studies</th></tr></thead>
+      <tbody>
+<tr><th>CD8 share of T cells</th><td class="auc hi sig" style="--d:0.70"><strong>0.85</strong><small>q 0.02</small></td><td class="auc hi" style="--d:0.23"><strong>0.61</strong><small>q 0.5</small></td><td class="auc hi" style="--d:0.32"><strong>0.66</strong><small>q 0.25</small></td></tr>
+<tr><th>FCGR3A/GZMH/ADGRG1 program</th><td class="auc hi" style="--d:0.11"><strong>0.56</strong><small>q 1</small></td><td class="auc hi" style="--d:0.25"><strong>0.62</strong><small>q 0.5</small></td><td class="auc hi" style="--d:0.22"><strong>0.61</strong><small>q 0.32</small></td></tr>
+<tr><th>GZMK/CCL5/HLA-DRB5 program</th><td class="auc hi" style="--d:0.09"><strong>0.55</strong><small>q 1</small></td><td class="auc hi" style="--d:0.10"><strong>0.55</strong><small>q 0.71</small></td><td class="auc hi" style="--d:0.10"><strong>0.55</strong><small>q 0.65</small></td></tr>
+<tr><th>IL17RB/TNFRSF4/IL13 program</th><td class="auc lo sig" style="--d:0.64"><strong>0.18</strong><small>q 0.021</small></td><td class="auc lo" style="--d:0.12"><strong>0.44</strong><small>q 0.71</small></td><td class="auc lo" style="--d:0.23"><strong>0.39</strong><small>q 0.32</small></td></tr>
+<tr><th>IL7R/MALAT1/TCF7 program</th><td class="auc lo" style="--d:0.00"><strong>0.50</strong><small>q 1</small></td><td class="auc hi" style="--d:0.13"><strong>0.56</strong><small>q 0.71</small></td><td class="auc hi" style="--d:0.10"><strong>0.55</strong><small>q 0.65</small></td></tr>
+<tr><th>LRRN3/CISH/CAPG program</th><td class="auc hi" style="--d:0.02"><strong>0.51</strong><small>q 1</small></td><td class="auc hi" style="--d:0.23"><strong>0.61</strong><small>q 0.5</small></td><td class="auc hi" style="--d:0.18"><strong>0.59</strong><small>q 0.42</small></td></tr>
+<tr><th>NPIPB5/AKNA/MACF1 program</th><td class="auc hi" style="--d:0.15"><strong>0.58</strong><small>q 1</small></td><td class="auc lo" style="--d:0.07"><strong>0.47</strong><small>q 0.71</small></td><td class="auc lo" style="--d:0.02"><strong>0.49</strong><small>q 0.89</small></td></tr>
+<tr><th>NR4A2/ENC1/RGS1 program</th><td class="auc lo" style="--d:0.04"><strong>0.48</strong><small>q 1</small></td><td class="auc hi" style="--d:0.08"><strong>0.54</strong><small>q 0.71</small></td><td class="auc hi" style="--d:0.05"><strong>0.53</strong><small>q 0.81</small></td></tr>
+<tr><th>RRM2/UBE2C/MKI67 program (cell cycle)</th><td class="auc hi" style="--d:0.28"><strong>0.64</strong><small>q 0.77</small></td><td class="auc hi" style="--d:0.08"><strong>0.54</strong><small>q 0.71</small></td><td class="auc hi" style="--d:0.12"><strong>0.56</strong><small>q 0.65</small></td></tr>
+<tr><th>Genes per cell (quality)</th><td class="auc hi" style="--d:0.19"><strong>0.59</strong><small>q 1</small></td><td class="auc lo" style="--d:0.39"><strong>0.30</strong><small>q 0.23</small></td><td class="auc lo" style="--d:0.28"><strong>0.36</strong><small>q 0.29</small></td></tr>
+      </tbody></table></div>
+    <p class="note">AUC within product (axi-cel, tisa-cel): above 0.5 (orange) = higher in responders, below (blue) = lower. Underlined: q &lt; 0.05, Benjamini&ndash;Hochberg.</p>
+  </div>
+</section>
+
+<section class="section data-section" id="data">
+  <div class="container data-grid">
+    <div class="heading"><p class="kicker">Data</p><h2>Sources.</h2>
+      <p>All data are public. The browser holds log-normalized expression of the most variable genes and the markers used; full counts are on GEO.</p>
+      <div class="buttons" style="margin-top:26px"><a class="button button-dark" href="browser.html">Open the browser</a></div></div>
+    <div class="cite-list">
+<div><p style="margin:0"><strong>Haradhvala 2022</strong><small>Haradhvala et al., Nature Medicine 28:1848–1859, 2022</small></p><span><a href="https://doi.org/10.1038/s41591-022-01959-0">Paper</a> &nbsp; <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE197268">GSE197268</a></span></div>
+<div><p style="margin:0"><strong>Maurer 2024</strong><small>Maurer et al., Blood 144:2490–2502, 2024</small></p><span><a href="https://doi.org/10.1182/blood.2024024381">Paper</a> &nbsp; <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE273170">GSE273170</a></span></div>
+<div><p style="margin:0"><strong>Sheih 2020</strong><small>Sheih et al., Nature Communications 11:219, 2020</small></p><span><a href="https://doi.org/10.1038/s41467-019-13880-1">Paper</a> &nbsp; <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125881">GSE125881</a></span></div>
+<div><p style="margin:0"><strong>Cao 2025</strong><small>Cao et al., Nature Communications 16:4205, 2025</small></p><span><a href="https://doi.org/10.1038/s41467-025-59298-w">Paper</a> &nbsp; <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE207192">GSE207192</a></span></div>
+<div><p style="margin:0"><strong>Wang 2023</strong><small>Wang et al., Signal Transduction and Targeted Therapy 8:409, 2023</small></p><span><a href="https://doi.org/10.1038/s41392-023-01659-2">Paper</a> &nbsp; <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE243325">GSE243325</a></span></div>
+<div><p style="margin:0"><strong>Geyer 2025</strong><small>Geyer et al., Blood 146:3163–3174, 2025</small></p><span><a href="https://doi.org/10.1182/blood.2025029532">Paper</a> &nbsp; <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE294601">GSE294601</a></span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer"><div class="container footer-inner">
+  <a class="brand" href="#top" style="color:#fff"><span class="brand-mark"></span>CAR T-cell browser</a>
+  <p>Built with the <a href="https://cellbrowser.readthedocs.io">UCSC Cell Browser</a> (Speir et al., Bioinformatics 2021).<br>Data from the studies listed above.</p>
+</div></footer>
 </body>
-<script>
-       // Bust cache on every load
-       //(function() {
-       //  const url = new URL(window.location.href);
-       //  url.searchParams.set("nc", performance.now()); // high-precision unique
-       //  if (!window.location.search.includes("nc=")) {
-       //    window.location.replace(url.toString());
-       //  }
-       //})();
-       
-       // Prevent bfcache restore
-       window.onpageshow = function(e) {
-         if (e.persisted) {
-           window.location.reload();
-         }
-       };
-</script>
-   <script>
-var rootMd5 = 'de536c2f63';
-cellbrowser.main(rootMd5);
-</script>
 </html>

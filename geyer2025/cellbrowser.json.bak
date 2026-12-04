@@ -26,5 +26,9 @@
     }
   ],
   "quickGenesFile": "quickGenes.tsv",
+  "colors": {
+    "Clone-informed state": "colors_state.tsv",
+    "Sample class": "colors_class.tsv"
+  },
   "inDir": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/geyer2025"
 }

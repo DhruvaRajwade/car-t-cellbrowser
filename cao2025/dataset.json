@@ -4,55 +4,67 @@
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/cao2025/meta.tsv",
       "md5": "66003fec6c",
       "size": 8334517,
-      "mtime": "2026-12-03 11:31:41"
+      "mtime": "2026-12-04 00:18:20"
+    },
+    "colors:Clone-informed state": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/cao2025/colors_state.tsv",
+      "md5": "69093a7a10",
+      "size": 191,
+      "mtime": "2026-12-04 00:18:20"
+    },
+    "colors:Sample class": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/cao2025/colors_class.tsv",
+      "md5": "eaecbd2551",
+      "size": 263,
+      "mtime": "2026-12-04 00:18:20"
     },
     "outMeta": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/site/cao2025/meta.tsv",
       "md5": "46b9565c5b",
       "size": 7674494,
-      "mtime": "2026-12-03 12:05:24"
+      "mtime": "2026-12-04 00:52:11"
     },
     "inMatrix": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/cao2025/matrix.mtx.gz",
-      "md5": "1f0e327d6d",
+      "md5": "6cd8ae5691",
       "size": 165917099,
-      "mtime": "2026-12-03 11:31:38"
+      "mtime": "2026-12-04 00:18:16"
     },
     "barcodes": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/cao2025/barcodes.tsv.gz",
-      "md5": "a73ae803ae",
+      "md5": "f346a4505b",
       "size": 163055,
-      "mtime": "2026-12-03 11:26:25"
+      "mtime": "2026-12-04 00:13:03"
     },
     "features": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/cao2025/features.tsv.gz",
-      "md5": "0f569ad618",
+      "md5": "dd390cf2f2",
       "size": 10517,
-      "mtime": "2026-12-03 11:26:24"
+      "mtime": "2026-12-04 00:13:03"
     },
     "exprMatrix": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/site/cao2025/exprMatrix.json",
       "md5": "0b89e180d4",
       "size": 85299,
-      "mtime": "2026-12-03 12:06:19"
+      "mtime": "2026-12-04 00:53:07"
     },
     "outMatrix": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/site/cao2025/matrix.mtx.gz",
-      "md5": "1f0e327d6d",
+      "md5": "6cd8ae5691",
       "size": 165917099,
-      "mtime": "2026-12-03 12:05:26"
+      "mtime": "2026-12-04 00:52:14"
     },
     "desc": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/cao2025/desc.conf",
       "md5": "4ed9faf0ed",
       "size": 619,
-      "mtime": "2026-12-03 11:31:41"
+      "mtime": "2026-12-04 00:18:20"
     },
     "conf": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/cao2025/cellbrowser.conf",
-      "md5": "30f09bca30",
-      "size": 1167,
-      "mtime": "2026-12-03 11:31:41"
+      "md5": "8bfbfdd01e",
+      "size": 1761,
+      "mtime": "2026-12-04 00:18:20"
     }
   },
   "sampleCount": 33000,
@@ -64,7 +76,7 @@
       "type": "uniqueString",
       "maxSize": 36,
       "diffValCount": 33000,
-      "md5": "5c009096b2"
+      "md5": "9f09474fc8"
     },
     {
       "name": "Sampletype",
@@ -82,12 +94,16 @@
       ],
       "arrType": "Uint8",
       "diffValCount": 2,
-      "md5": "70a5a56328"
+      "md5": "1de1c4b018"
     },
     {
       "name": "Sampleclass",
       "label": "Sample class",
       "type": "enum",
+      "colors": [
+        "362FD9",
+        "E63946"
+      ],
       "valCounts": [
         [
           "infusion product",
@@ -100,7 +116,7 @@
       ],
       "arrType": "Uint8",
       "diffValCount": 2,
-      "md5": "2a0b91d528"
+      "md5": "378ee4a20a"
     },
     {
       "name": "Patient",
@@ -138,7 +154,7 @@
       ],
       "arrType": "Uint8",
       "diffValCount": 7,
-      "md5": "0cc8d8dbfd"
+      "md5": "748e1e55cd"
     },
     {
       "name": "Day",
@@ -146,12 +162,22 @@
       "arrType": "float32",
       "type": "float",
       "diffValCount": 10,
-      "md5": "816ab85c57"
+      "md5": "c3e1644179"
     },
     {
       "name": "CloneMinusinformedstate",
       "label": "Clone-informed state",
       "type": "enum",
+      "colors": [
+        "c7a20a",
+        "e6550d",
+        "a50f15",
+        "fdae6b",
+        "3182bd",
+        "756bb1",
+        "31a354",
+        "9ecae1"
+      ],
       "valCounts": [
         [
           "CD8 cytotoxic NK-like",
@@ -188,7 +214,7 @@
       ],
       "arrType": "Uint8",
       "diffValCount": 8,
-      "md5": "04e8f76b91"
+      "md5": "59cebdecfc"
     },
     {
       "name": "CellTypisttypecorrected",
@@ -218,7 +244,7 @@
       ],
       "arrType": "Uint8",
       "diffValCount": 5,
-      "md5": "b004ba021c"
+      "md5": "ce55122dbc"
     },
     {
       "name": "ProjecTILsstate",
@@ -288,7 +314,7 @@
       ],
       "arrType": "Uint8",
       "diffValCount": 15,
-      "md5": "d12104fa23"
+      "md5": "53c90b3c0e"
     },
     {
       "name": "Markergating",
@@ -350,7 +376,7 @@
       ],
       "arrType": "Uint8",
       "diffValCount": 13,
-      "md5": "c2bdea38cc"
+      "md5": "4e3f5ad1e4"
     },
     {
       "name": "Geneprogram",
@@ -380,7 +406,7 @@
       ],
       "arrType": "Uint8",
       "diffValCount": 5,
-      "md5": "fe71185925"
+      "md5": "6093f6d1e8"
     },
     {
       "name": "Ownclustersnamed",
@@ -422,7 +448,7 @@
       ],
       "arrType": "Uint8",
       "diffValCount": 8,
-      "md5": "c9572cf2a9"
+      "md5": "29329d0f38"
     },
     {
       "name": "CloneTRB",
@@ -94280,7 +94306,7 @@
       ],
       "arrType": "Uint16",
       "diffValCount": 23462,
-      "md5": "2f944d08d1"
+      "md5": "f33e8d5f5a"
     },
     {
       "name": "Clonesizecellsallsamples",
@@ -94288,7 +94314,7 @@
       "arrType": "float32",
       "type": "int",
       "diffValCount": 79,
-      "md5": "6400f8568e"
+      "md5": "536248ce0b"
     },
     {
       "name": "CARstatus",
@@ -94310,7 +94336,7 @@
       ],
       "arrType": "Uint8",
       "diffValCount": 3,
-      "md5": "f4eaadbc29"
+      "md5": "e3b8a9de91"
     },
     {
       "name": "Genesdetected",
@@ -94318,7 +94344,7 @@
       "arrType": "float32",
       "type": "int",
       "diffValCount": 5384,
-      "md5": "58b7045a12"
+      "md5": "68ca609858"
     },
     {
       "name": "UMIs",
@@ -94326,7 +94352,7 @@
       "arrType": "float32",
       "type": "float",
       "diffValCount": 16457,
-      "md5": "ca7e690caa"
+      "md5": "9194c5063a"
     },
     {
       "name": "Percmitochondrial",
@@ -94334,7 +94360,7 @@
       "arrType": "float32",
       "type": "float",
       "diffValCount": 957,
-      "md5": "d1057da750"
+      "md5": "f3993bf710"
     }
   ],
   "matrixArrType": "Float32",
@@ -94343,7 +94369,7 @@
     {
       "name": "coords_0",
       "shortLabel": "UMAP, this study",
-      "md5": "458fd64bfd",
+      "md5": "1b49a70a3f",
       "gzip": true,
       "minX": -9.6557255,
       "maxX": 19.0973,
@@ -94356,7 +94382,7 @@
     {
       "name": "coords_1",
       "shortLabel": "UMAP, Harmony on sample batch",
-      "md5": "b479edd0d8",
+      "md5": "7b2603d188",
       "gzip": true,
       "minX": -7.097411,
       "maxX": 16.398294,
@@ -94505,6 +94531,6 @@
   "dotplotCache": "dotplotCache.json",
   "name": "cao2025",
   "firstBuildTime": "2026-12-03T13:06:20.658397",
-  "lastBuildTime": "2026-12-03T13:06:20.658408",
-  "md5": "165634b231"
+  "lastBuildTime": "2026-12-04T01:53:09.112171",
+  "md5": "b2adc1a5d6"
 }
