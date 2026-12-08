@@ -103,6 +103,15 @@ tbody th { font-size: .9rem; font-weight: 700; white-space: nowrap; }
 .auc.lo { background: rgba(43, 108, 176, calc(var(--d) * .55)); }
 .auc.sig strong { font-weight: 800; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
 .na { color: #b5b2a8; text-align: center; }
+.ep-cell { display: flex; flex-wrap: wrap; gap: 6px; }
+.ep-chip { background: #f7f5ee; border: 1px solid #e6e3d8; border-radius: 999px; color: #3f3d37; font-size: .76rem; padding: 5px 10px; text-decoration: none; transition: background 160ms ease; white-space: nowrap; }
+.ep-chip:hover { background: var(--accent-soft); border-color: #f3c4a3; color: var(--accent-dark); }
+.ep-chip b { color: #8a877d; font-weight: 700; margin-left: 3px; }
+th small.expect { color: #8a877d; display: block; font-size: .7rem; font-weight: 500; margin-top: 3px; white-space: normal; }
+.auc em.src { color: #8a877d; display: block; font-size: .62rem; font-style: normal; font-weight: 800; letter-spacing: .06em; margin-top: 2px; text-transform: uppercase; }
+.sub-h { font-family: Manrope, sans-serif; font-size: 1.25rem; letter-spacing: -.02em; margin: 44px 0 14px; }
+.ep-table thead th { text-align: center; }
+.ep-table thead th:first-child { text-align: left; }
 .note { color: var(--muted); font-size: .84rem; line-height: 1.65; margin: 16px 0 0; max-width: 900px; }
 
 .data-section { background: #f6e2d4; }

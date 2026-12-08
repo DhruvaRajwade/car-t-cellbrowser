@@ -1,0 +1,662 @@
+{
+  "fileVersions": {
+    "inMeta": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/yu2025/meta.tsv",
+      "md5": "46445c44fd",
+      "size": 5369840,
+      "mtime": "2026-12-08 17:15:33"
+    },
+    "colors:Clone-informed state": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/yu2025/colors_state.tsv",
+      "md5": "69093a7a10",
+      "size": 191,
+      "mtime": "2026-12-08 17:15:33"
+    },
+    "outMeta": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/site/yu2025/meta.tsv",
+      "md5": "af989e6182",
+      "size": 3851805,
+      "mtime": "2026-12-08 17:28:10"
+    },
+    "inMatrix": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/yu2025/matrix.mtx.gz",
+      "md5": "c278623d35",
+      "size": 188626998,
+      "mtime": "2026-12-08 17:15:30"
+    },
+    "barcodes": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/yu2025/barcodes.tsv.gz",
+      "md5": "b58a0cce59",
+      "size": 170228,
+      "mtime": "2026-12-08 17:10:00"
+    },
+    "features": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/yu2025/features.tsv.gz",
+      "md5": "7e5f66dde0",
+      "size": 10376,
+      "mtime": "2026-12-08 17:10:00"
+    },
+    "exprMatrix": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/site/yu2025/exprMatrix.json",
+      "md5": "1a12341f27",
+      "size": 84966,
+      "mtime": "2026-12-08 17:29:13"
+    },
+    "outMatrix": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/site/yu2025/matrix.mtx.gz",
+      "md5": "c278623d35",
+      "size": 188626998,
+      "mtime": "2026-12-08 17:28:12"
+    },
+    "desc": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/yu2025/desc.conf",
+      "md5": "68e5af1b67",
+      "size": 689,
+      "mtime": "2026-12-08 17:15:33"
+    },
+    "conf": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/yu2025/cellbrowser.conf",
+      "md5": "776f98c03d",
+      "size": 1276,
+      "mtime": "2026-12-08 17:15:33"
+    }
+  },
+  "sampleCount": 33000,
+  "matrixWasFiltered": false,
+  "metaFields": [
+    {
+      "name": "cellId",
+      "label": "cellId",
+      "type": "uniqueString",
+      "maxSize": 29,
+      "diffValCount": 33000,
+      "md5": "f012e190a4"
+    },
+    {
+      "name": "Patient",
+      "label": "Patient",
+      "type": "enum",
+      "valCounts": [
+        [
+          "CAR130",
+          2607
+        ],
+        [
+          "CAR218",
+          2125
+        ],
+        [
+          "CAR200",
+          1644
+        ],
+        [
+          "CAR201",
+          1396
+        ],
+        [
+          "CAR245",
+          1353
+        ],
+        [
+          "CAR154",
+          1225
+        ],
+        [
+          "CAR167",
+          1144
+        ],
+        [
+          "CAR219",
+          1132
+        ],
+        [
+          "CAR213",
+          1127
+        ],
+        [
+          "CAR240",
+          1122
+        ],
+        [
+          "CAR180",
+          884
+        ],
+        [
+          "CAR149",
+          869
+        ],
+        [
+          "CAR143",
+          788
+        ],
+        [
+          "CAR184",
+          767
+        ],
+        [
+          "CAR186",
+          757
+        ],
+        [
+          "CAR172",
+          752
+        ],
+        [
+          "CAR152",
+          737
+        ],
+        [
+          "CAR161",
+          709
+        ],
+        [
+          "CAR237",
+          706
+        ],
+        [
+          "CAR210",
+          703
+        ],
+        [
+          "CAR147",
+          667
+        ],
+        [
+          "CAR138",
+          643
+        ],
+        [
+          "CAR159",
+          601
+        ],
+        [
+          "CAR158",
+          595
+        ],
+        [
+          "CAR214",
+          586
+        ],
+        [
+          "CAR136",
+          511
+        ],
+        [
+          "CAR239",
+          507
+        ],
+        [
+          "CAR247",
+          500
+        ],
+        [
+          "CAR178",
+          493
+        ],
+        [
+          "CAR153",
+          463
+        ],
+        [
+          "CAR133",
+          449
+        ],
+        [
+          "CAR134",
+          406
+        ],
+        [
+          "CAR227",
+          403
+        ],
+        [
+          "CAR193",
+          387
+        ],
+        [
+          "CAR190",
+          379
+        ],
+        [
+          "CAR135",
+          331
+        ],
+        [
+          "CAR122",
+          316
+        ],
+        [
+          "CAR42",
+          253
+        ],
+        [
+          "CAR160",
+          248
+        ],
+        [
+          "CAR120",
+          211
+        ],
+        [
+          "CAR113",
+          198
+        ],
+        [
+          "CAR56",
+          163
+        ],
+        [
+          "CAR144",
+          148
+        ],
+        [
+          "CAR196",
+          140
+        ],
+        [
+          "CAR99",
+          116
+        ],
+        [
+          "CAR80",
+          103
+        ],
+        [
+          "CAR146",
+          101
+        ],
+        [
+          "CAR127",
+          97
+        ],
+        [
+          "CAR74",
+          80
+        ],
+        [
+          "CAR78",
+          80
+        ],
+        [
+          "CAR114",
+          61
+        ],
+        [
+          "CAR65",
+          53
+        ],
+        [
+          "CAR72",
+          50
+        ],
+        [
+          "CAR89",
+          40
+        ],
+        [
+          "CAR59",
+          35
+        ],
+        [
+          "CAR94",
+          26
+        ],
+        [
+          "CAR187",
+          13
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 57,
+      "md5": "ec7a00ea4c"
+    },
+    {
+      "name": "Product",
+      "label": "Product",
+      "type": "enum",
+      "valCounts": [
+        [
+          "axi-cel",
+          23795
+        ],
+        [
+          "tisa-cel",
+          9205
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 2,
+      "md5": "469ce4051a"
+    },
+    {
+      "name": "Durableresponse",
+      "label": "Durable response",
+      "type": "enum",
+      "valCounts": [
+        [
+          "non-responder",
+          22360
+        ],
+        [
+          "responder",
+          10640
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 2,
+      "md5": "6a9e84ef3a"
+    },
+    {
+      "name": "CRSauthorgroups",
+      "label": "CRS (author groups)",
+      "type": "enum",
+      "valCounts": [
+        [
+          "light",
+          22552
+        ],
+        [
+          "severe",
+          10448
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 2,
+      "md5": "97841ec94d"
+    },
+    {
+      "name": "ICANSauthorgroups",
+      "label": "ICANS (author groups)",
+      "type": "enum",
+      "valCounts": [
+        [
+          "low",
+          23404
+        ],
+        [
+          "high",
+          9596
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 2,
+      "md5": "9ad81efb93"
+    },
+    {
+      "name": "CloneMinusinformedstate",
+      "label": "Clone-informed state",
+      "type": "enum",
+      "colors": [
+        "c7a20a",
+        "3182bd",
+        "756bb1",
+        "e6550d",
+        "31a354",
+        "fdae6b",
+        "9ecae1",
+        "a50f15"
+      ],
+      "valCounts": [
+        [
+          "CD8 cytotoxic NK-like",
+          7158
+        ],
+        [
+          "CD4 activated",
+          5466
+        ],
+        [
+          "CD4 FOXP3+",
+          5347
+        ],
+        [
+          "CD8 GZMK+ effector",
+          4520
+        ],
+        [
+          "CD4 IL7R+ memory",
+          4201
+        ],
+        [
+          "CD8 naive/memory",
+          2184
+        ],
+        [
+          "CD4 naive/CM",
+          2138
+        ],
+        [
+          "CD8 activated",
+          1986
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 8,
+      "md5": "fb381845b1"
+    },
+    {
+      "name": "CellTypisttypecorrected",
+      "label": "CellTypist type (corrected)",
+      "type": "enum",
+      "valCounts": [
+        [
+          "CD8 effector/EM",
+          14780
+        ],
+        [
+          "CD4 effector/EM",
+          11110
+        ],
+        [
+          "Treg",
+          4818
+        ],
+        [
+          "CD4 naive/CM",
+          1224
+        ],
+        [
+          "CD8 naive/CM",
+          1068
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 5,
+      "md5": "606b7c55fe"
+    },
+    {
+      "name": "Genesdetected",
+      "label": "Genes detected",
+      "arrType": "float32",
+      "type": "int",
+      "diffValCount": 6227,
+      "md5": "7b3af40b87"
+    },
+    {
+      "name": "UMIs",
+      "label": "UMIs",
+      "arrType": "float32",
+      "type": "float",
+      "diffValCount": 19518,
+      "md5": "f17d39bca3"
+    },
+    {
+      "name": "Percmitochondrial",
+      "label": "% mitochondrial",
+      "arrType": "float32",
+      "type": "float",
+      "diffValCount": 1994,
+      "md5": "d8b0c99221"
+    }
+  ],
+  "matrixArrType": "Float32",
+  "labelField": "Clone-informed state",
+  "coords": [
+    {
+      "name": "coords_0",
+      "shortLabel": "UMAP, this study",
+      "md5": "30f35aa5e3",
+      "gzip": true,
+      "minX": -3.393367,
+      "maxX": 16.546686,
+      "minY": -5.1847615,
+      "maxY": 12.970936,
+      "type": "Float32",
+      "textFname": "UMAP_this_study.coords.tsv.gz",
+      "labelMd5": "d41d8cd98f"
+    },
+    {
+      "name": "coords_1",
+      "shortLabel": "UMAP, Harmony on sample batch",
+      "md5": "e67f7ed88d",
+      "gzip": true,
+      "minX": -4.0768743,
+      "maxX": 13.785095,
+      "minY": 1.8303876,
+      "maxY": 16.237484,
+      "type": "Float32",
+      "textFname": "UMAP_Harmony_on_sample_batch.coords.tsv.gz",
+      "labelMd5": "d41d8cd98f"
+    }
+  ],
+  "hasFiles": [
+    "datasetDesc"
+  ],
+  "topMarkers": {
+    "CD4 FOXP3+": [
+      "LTB",
+      "AQP3",
+      "CTSH",
+      "CD4",
+      "TNFRSF1B"
+    ],
+    "CD4 IL7R+ memory": [
+      "CD40LG",
+      "TNFRSF4",
+      "CD4",
+      "HLA-DRB1",
+      "HLA-DRA"
+    ],
+    "CD4 activated": [
+      "MT2A",
+      "CD82",
+      "TNFRSF18",
+      "PPP1R2",
+      "CAPG"
+    ],
+    "CD4 naive/CM": [
+      "STAT1",
+      "HLA-E",
+      "IFITM1",
+      "MAL",
+      "TCF7"
+    ],
+    "CD8 GZMK+ effector": [
+      "CD8A",
+      "NKG7",
+      "CD8B",
+      "CCL5",
+      "CTSW"
+    ],
+    "CD8 activated": [
+      "CD8B",
+      "CD8A",
+      "IFITM1",
+      "LRRN3",
+      "CD27"
+    ],
+    "CD8 cytotoxic NK-like": [
+      "NKG7",
+      "GZMA",
+      "CCL5",
+      "HLA-DRB1",
+      "HLA-DRB5"
+    ],
+    "CD8 naive/memory": [
+      "CD8A",
+      "CD8B",
+      "CAPG",
+      "GATA3",
+      "IL9R"
+    ]
+  },
+  "markers": [
+    {
+      "name": "markers_0",
+      "shortLabel": "Cluster Markers",
+      "clusterList": [
+        "CD4 FOXP3+",
+        "CD4 IL7R+ memory",
+        "CD4 activated",
+        "CD4 naive/CM",
+        "CD8 GZMK+ effector",
+        "CD8 activated",
+        "CD8 cytotoxic NK-like",
+        "CD8 naive/memory"
+      ]
+    }
+  ],
+  "quickGenes": [
+    [
+      "CD4"
+    ],
+    [
+      "CD8A"
+    ],
+    [
+      "CCR7"
+    ],
+    [
+      "SELL"
+    ],
+    [
+      "TCF7"
+    ],
+    [
+      "IL7R"
+    ],
+    [
+      "GZMK"
+    ],
+    [
+      "GZMB"
+    ],
+    [
+      "PRF1"
+    ],
+    [
+      "CX3CR1"
+    ],
+    [
+      "KLRD1"
+    ],
+    [
+      "FOXP3"
+    ],
+    [
+      "IL2RA"
+    ],
+    [
+      "HLA-DRA"
+    ],
+    [
+      "MKI67"
+    ],
+    [
+      "PDCD1"
+    ],
+    [
+      "TOX"
+    ],
+    [
+      "TRDC"
+    ]
+  ],
+  "shortLabel": "Yu 2025 · lymphoma, axi-cel and tisa-cel products",
+  "defColorField": "Clone-informed state",
+  "dotplotCache": "dotplotCache.json",
+  "name": "yu2025",
+  "firstBuildTime": "2026-12-08T18:29:14.172436",
+  "lastBuildTime": "2026-12-08T18:29:14.172447",
+  "md5": "591f78b9e0"
+}

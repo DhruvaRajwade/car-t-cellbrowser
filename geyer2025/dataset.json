@@ -2,69 +2,69 @@
   "fileVersions": {
     "inMeta": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/geyer2025/meta.tsv",
-      "md5": "9d5afd14ec",
-      "size": 9474361,
-      "mtime": "2026-12-04 01:23:40"
+      "md5": "847adcf0cc",
+      "size": 9726673,
+      "mtime": "2026-12-08 17:08:12"
     },
     "colors:Clone-informed state": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/geyer2025/colors_state.tsv",
       "md5": "69093a7a10",
       "size": 191,
-      "mtime": "2026-12-04 01:23:40"
+      "mtime": "2026-12-08 17:08:13"
     },
     "colors:Sample class": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/geyer2025/colors_class.tsv",
       "md5": "b9b3c84770",
       "size": 281,
-      "mtime": "2026-12-04 01:23:40"
+      "mtime": "2026-12-08 17:08:13"
     },
     "outMeta": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/site/geyer2025/meta.tsv",
-      "md5": "27c83b3fc4",
-      "size": 7956347,
-      "mtime": "2026-12-04 01:24:35"
+      "md5": "092bd2d9cf",
+      "size": 8208659,
+      "mtime": "2026-12-08 17:27:05"
     },
     "inMatrix": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/geyer2025/matrix.mtx.gz",
-      "md5": "b26db7f534",
-      "size": 180387324,
-      "mtime": "2026-12-04 01:23:37"
+      "md5": "531553de08",
+      "size": 180110747,
+      "mtime": "2026-12-08 17:08:10"
     },
     "barcodes": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/geyer2025/barcodes.tsv.gz",
-      "md5": "d8addb8a44",
-      "size": 170920,
-      "mtime": "2026-12-04 01:18:09"
+      "md5": "8b97194da8",
+      "size": 170856,
+      "mtime": "2026-12-08 17:02:37"
     },
     "features": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/geyer2025/features.tsv.gz",
-      "md5": "c9024dad0f",
-      "size": 10429,
-      "mtime": "2026-12-04 01:18:09"
+      "md5": "87d78488b4",
+      "size": 10420,
+      "mtime": "2026-12-08 17:02:36"
     },
     "exprMatrix": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/site/geyer2025/exprMatrix.json",
-      "md5": "ea740b71c6",
-      "size": 85192,
-      "mtime": "2026-12-04 01:25:35"
+      "md5": "daf70d1bc4",
+      "size": 85182,
+      "mtime": "2026-12-08 17:28:08"
     },
     "outMatrix": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/site/geyer2025/matrix.mtx.gz",
-      "md5": "b26db7f534",
-      "size": 180387324,
-      "mtime": "2026-12-04 01:24:37"
+      "md5": "531553de08",
+      "size": 180110747,
+      "mtime": "2026-12-08 17:27:08"
     },
     "desc": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/geyer2025/desc.conf",
       "md5": "2503315c3d",
       "size": 621,
-      "mtime": "2026-12-04 01:23:40"
+      "mtime": "2026-12-08 17:08:13"
     },
     "conf": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/geyer2025/cellbrowser.conf",
-      "md5": "bb33cd551f",
-      "size": 2136,
-      "mtime": "2026-12-04 01:23:40"
+      "md5": "b79af28b31",
+      "size": 2818,
+      "mtime": "2026-12-08 17:08:13"
     }
   },
   "sampleCount": 33000,
@@ -76,7 +76,7 @@
       "type": "uniqueString",
       "maxSize": 71,
       "diffValCount": 33000,
-      "md5": "a562263504"
+      "md5": "ce000d88b4"
     },
     {
       "name": "Sampletype",
@@ -122,7 +122,7 @@
       ],
       "arrType": "Uint8",
       "diffValCount": 9,
-      "md5": "cac3e4d350"
+      "md5": "05ffd7985e"
     },
     {
       "name": "Sampleclass",
@@ -159,7 +159,7 @@
       ],
       "arrType": "Uint8",
       "diffValCount": 5,
-      "md5": "7baf4a1963"
+      "md5": "4b2a46001f"
     },
     {
       "name": "Patient",
@@ -168,28 +168,28 @@
       "valCounts": [
         [
           "CLEAR1",
-          10527
+          10591
         ],
         [
           "CLEAR3",
-          6819
+          6868
         ],
         [
           "CLEAR4",
-          6225
+          6054
         ],
         [
           "CLEAR2",
-          5967
+          6019
         ],
         [
           "CLEAR5",
-          3462
+          3468
         ]
       ],
       "arrType": "Uint8",
       "diffValCount": 5,
-      "md5": "1ec1016793"
+      "md5": "bb468ad4c5"
     },
     {
       "name": "Day",
@@ -197,25 +197,59 @@
       "arrType": "float32",
       "type": "float",
       "diffValCount": 15,
-      "md5": "8c120988da"
+      "md5": "6f8ffa31c5"
     },
     {
-      "name": "Response",
-      "label": "Response",
+      "name": "Responseatweek2",
+      "label": "Response at week 2",
       "type": "enum",
       "valCounts": [
         [
           "MLFS, MRD-neg (week 2)",
-          19956
+          20078
         ],
         [
           "no response (week 2)",
-          13044
+          12922
         ]
       ],
       "arrType": "Uint8",
       "diffValCount": 2,
-      "md5": "e45c8e6b02"
+      "md5": "d618923b30"
+    },
+    {
+      "name": "CRSgrade",
+      "label": "CRS grade",
+      "arrType": "float32",
+      "type": "int",
+      "diffValCount": 4,
+      "md5": "307f1df7de"
+    },
+    {
+      "name": "ICANSgrade",
+      "label": "ICANS grade",
+      "arrType": "float32",
+      "type": "int",
+      "diffValCount": 2,
+      "md5": "9c5e374101"
+    },
+    {
+      "name": "DoseMinuslimitingtoxicity",
+      "label": "Dose-limiting toxicity",
+      "type": "enum",
+      "valCounts": [
+        [
+          "yes",
+          20078
+        ],
+        [
+          "no",
+          12922
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 2,
+      "md5": "e86c9f6d21"
     },
     {
       "name": "CloneMinusinformedstate",
@@ -234,40 +268,40 @@
       "valCounts": [
         [
           "CD8 GZMK+ effector",
-          7021
+          7071
         ],
         [
           "CD4 naive/CM",
-          5639
+          5614
         ],
         [
           "CD4 IL7R+ memory",
-          5295
+          5308
         ],
         [
           "CD8 activated",
-          5050
+          5020
         ],
         [
           "CD4 activated",
-          4944
+          4909
         ],
         [
           "CD4 FOXP3+",
-          1941
+          1956
         ],
         [
           "CD8 naive/memory",
-          1593
+          1567
         ],
         [
           "CD8 cytotoxic NK-like",
-          1517
+          1555
         ]
       ],
       "arrType": "Uint8",
       "diffValCount": 8,
-      "md5": "fc344c0221"
+      "md5": "f378634165"
     },
     {
       "name": "CellTypisttypecorrected",
@@ -276,15 +310,15 @@
       "valCounts": [
         [
           "CD8 effector/EM",
-          12343
+          12375
         ],
         [
           "CD4 effector/EM",
-          11953
+          11937
         ],
         [
           "CD4 naive/CM",
-          3796
+          3795
         ],
         [
           "CD8 naive/CM",
@@ -292,12 +326,12 @@
         ],
         [
           "Treg",
-          2070
+          2055
         ]
       ],
       "arrType": "Uint8",
       "diffValCount": 5,
-      "md5": "1d19cfb0c0"
+      "md5": "d3a9fafe46"
     },
     {
       "name": "ProjecTILsstate",
@@ -306,68 +340,72 @@
       "valCounts": [
         [
           "not T (outside gates)",
-          5665
+          5621
         ],
         [
           "CD8.TEX",
-          4445
+          4324
         ],
         [
           "CD4.Th17",
-          4014
+          3990
         ],
         [
           "CD4.Memory",
-          3279
+          3271
         ],
         [
           "CD4.NaiveLike",
-          2791
+          2787
         ],
         [
           "CD4.Treg",
-          2256
+          2273
         ],
         [
           "CD8.TEMRA",
-          2151
+          2227
         ],
         [
           "CD4.CTL_Exh",
-          1780
+          1783
         ],
         [
           "CD8.CM",
-          1533
+          1576
         ],
         [
           "CD8.EM",
-          1437
+          1441
         ],
         [
           "CD8.NaiveLike",
-          1150
+          1137
         ],
         [
           "CD4.Tfh",
-          890
+          929
         ],
         [
           "CD4.CTL_EOMES",
-          712
+          703
         ],
         [
           "CD4.CTL_GNLY",
-          646
+          689
         ],
         [
           "CD8.TPEX",
-          251
+          247
+        ],
+        [
+          "CD8.MAIT",
+          2
         ]
       ],
       "arrType": "Uint8",
-      "diffValCount": 15,
-      "md5": "c8014d0401"
+      "diffValCount": 16,
+      "md5": "b5e3e34dd9"
     },
     {
       "name": "Markergating",
@@ -376,60 +414,60 @@
       "valCounts": [
         [
           "CD4 other",
-          10175
+          10181
         ],
         [
           "CD4 naive/CM",
-          4364
-        ],
-        [
-          "CD8 naive/CM",
-          4125
+          4350
         ],
         [
           "CD8 cytotoxic effector",
-          4102
+          4119
+        ],
+        [
+          "CD8 naive/CM",
+          4082
         ],
         [
           "CD8 other",
-          2755
+          2708
         ],
         [
           "CD8 GZMK+ memory",
-          2360
+          2417
         ],
         [
           "Treg",
-          1904
+          1929
         ],
         [
           "gd T",
-          1299
+          1359
         ],
         [
           "CD4 GZMK+ memory",
-          659
+          653
         ],
         [
           "CD4 activated",
-          488
+          472
         ],
         [
           "MAIT",
-          484
+          454
         ],
         [
           "CD4 cytotoxic effector",
-          256
+          250
         ],
         [
           "CD8 activated",
-          29
+          26
         ]
       ],
       "arrType": "Uint8",
       "diffValCount": 13,
-      "md5": "c87a86a758"
+      "md5": "3ae93cc5be"
     },
     {
       "name": "Geneprogram",
@@ -438,16 +476,16 @@
       "valCounts": [
         [
           "NEAT1/MACF1/AKNA",
-          18367
+          18313
         ],
         [
           "FGFBP2/GZMH/CX3CR1",
-          14633
+          14687
         ]
       ],
       "arrType": "Uint8",
       "diffValCount": 2,
-      "md5": "300f6ea752"
+      "md5": "84a63e0094"
     },
     {
       "name": "Ownclustersnamed",
@@ -456,52 +494,52 @@
       "valCounts": [
         [
           "CD4 other",
-          12377
+          12365
         ],
         [
           "CD8 naive/CM",
-          6004
+          5950
         ],
         [
           "CD8 GZMK+ memory",
-          3908
+          4052
         ],
         [
           "CD4 naive/CM",
-          3672
+          3605
         ],
         [
           "CD8 cytotoxic effector",
-          3552
+          3502
         ],
         [
           "Treg",
-          1923
+          1938
         ],
         [
           "gd T",
-          1564
+          1588
         ]
       ],
       "arrType": "Uint8",
       "diffValCount": 7,
-      "md5": "a07d7bd5d5"
+      "md5": "4d9a048ce4"
     },
     {
       "name": "Genesdetected",
       "label": "Genes detected",
       "arrType": "float32",
       "type": "int",
-      "diffValCount": 5895,
-      "md5": "c53e0880f7"
+      "diffValCount": 5889,
+      "md5": "0be3374c2f"
     },
     {
       "name": "UMIs",
       "label": "UMIs",
       "arrType": "float32",
       "type": "float",
-      "diffValCount": 16621,
-      "md5": "14fff23589"
+      "diffValCount": 16593,
+      "md5": "eb33c73a55"
     },
     {
       "name": "Percmitochondrial",
@@ -509,7 +547,7 @@
       "arrType": "float32",
       "type": "float",
       "diffValCount": 974,
-      "md5": "345754bef1"
+      "md5": "159352e8cb"
     }
   ],
   "matrixArrType": "Float32",
@@ -518,11 +556,11 @@
     {
       "name": "coords_0",
       "shortLabel": "UMAP, this study",
-      "md5": "54291628c6",
+      "md5": "89a1dfefce",
       "gzip": true,
       "minX": -8.9622,
-      "maxX": 19.637476,
-      "minY": -12.247392,
+      "maxX": 19.675814,
+      "minY": -12.2272625,
       "maxY": 15.246833,
       "type": "Float32",
       "textFname": "UMAP_this_study.coords.tsv.gz",
@@ -531,12 +569,12 @@
     {
       "name": "coords_1",
       "shortLabel": "UMAP, Harmony on sample batch",
-      "md5": "560ccab919",
+      "md5": "8dbad67d87",
       "gzip": true,
       "minX": -7.7808967,
-      "maxX": 13.70731,
-      "minY": -6.1402187,
-      "maxY": 18.006449,
+      "maxX": 13.672828,
+      "minY": -6.1289263,
+      "maxY": 17.996138,
       "type": "Float32",
       "textFname": "UMAP_Harmony_on_sample_batch.coords.tsv.gz",
       "labelMd5": "d41d8cd98f"
@@ -550,28 +588,28 @@
       "HLA-A",
       "FOXP3",
       "B2M",
-      "HLA-C",
-      "BTG1"
+      "MALAT1",
+      "HLA-C"
     ],
     "CD4 IL7R+ memory": [
-      "CTSH",
       "LTB",
+      "CTSH",
       "CD40LG",
       "FTH1",
-      "ITGB1"
+      "CD4"
     ],
     "CD4 activated": [
       "HLA-DRA",
       "HLA-DPA1",
       "CD74",
       "HSP90AB1",
-      "HLA-DRB5"
+      "HLA-DRB1"
     ],
     "CD4 naive/CM": [
       "RPS4Y1",
-      "EEF1G",
       "RPLP0",
-      "LDHB",
+      "EEF1G",
+      "LTB",
       "RPS18"
     ],
     "CD8 GZMK+ effector": [
@@ -598,9 +636,9 @@
     "CD8 naive/memory": [
       "RPL13",
       "EEF1A1",
+      "RPL18A",
       "RPL32",
-      "RPS12",
-      "RPL18A"
+      "RPS12"
     ]
   },
   "markers": [
@@ -680,6 +718,6 @@
   "dotplotCache": "dotplotCache.json",
   "name": "geyer2025",
   "firstBuildTime": "2026-12-03T13:08:17.676836",
-  "lastBuildTime": "2026-12-04T02:25:36.383518",
-  "md5": "e3761f2f09"
+  "lastBuildTime": "2026-12-08T18:28:09.560878",
+  "md5": "8b64b34669"
 }

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CAR T-cell browser</title>
-<meta name="description" content="Single-cell RNA and T-cell receptor data of CAR T cells from six public studies, from blood before manufacture to blood after infusion.">
+<meta name="description" content="Single-cell RNA and T-cell receptor data of CAR T cells from eight public studies, from blood before manufacture to blood after infusion, with each patient's clinical endpoints.">
 <script>if (/[?&]ds=/.test(location.search)) location.replace("browser.html" + location.search + location.hash);</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap">
 <link rel="stylesheet" href="css/home.css">
@@ -12,7 +12,7 @@
 <body>
 <header class="site-header"><nav class="nav-shell">
   <a class="brand" href="#top"><span class="brand-mark"></span>CAR T-cell browser</a>
-  <div class="nav-links"><a href="#studies">Studies</a><a href="#states">States</a><a href="#response">Response</a><a href="#data">Data</a><a href="browser.html">Browser</a></div>
+  <div class="nav-links"><a href="#studies">Studies</a><a href="#states">States</a><a href="#endpoints">Endpoints</a><a href="#data">Data</a><a href="browser.html">Browser</a></div>
 </nav></header>
 
 <main id="top">
@@ -21,8 +21,8 @@
   <div class="container hero-grid">
     <div class="hero-copy">
       <p class="kicker"><span class="kicker-dot"></span>Single-cell RNA and T-cell receptors</p>
-      <h1>CAR T cells,<br><span class="grad">six studies</span></h1>
-      <p class="subtitle">Blood before manufacture, the infusion product and blood after infusion, with the same cell types and states in every study.</p>
+      <h1>CAR T cells,<br><span class="grad">eight studies</span></h1>
+      <p class="subtitle">Blood before manufacture, the infusion product and blood after infusion, with the same cell types and states in every study, and each patient's clinical endpoints.</p>
       <div class="buttons"><a class="button button-dark" href="browser.html">Open the browser</a><a class="button button-light" href="#studies">Choose a study</a></div>
     </div>
     <div class="hero-art"><div class="hero-ring"></div><div class="hero-disc"></div>
@@ -33,12 +33,12 @@
 <section class="section band">
   <div class="container">
     <p class="kicker">In this browser</p>
-    <h2>One layout for six studies.</h2>
+    <h2>One layout for eight studies.</h2>
     <p class="lead">Each study keeps its own UMAP. Cell types, states and clones are computed the same way in every study, so a colour means the same thing everywhere.</p>
     <div class="stat-row">
-      <div class="stat"><strong>6</strong><span>studies</span></div>
-      <div class="stat"><strong>64</strong><span>patients</span></div>
-      <div class="stat"><strong>0.58M</strong><span>T cells analysed</span></div>
+      <div class="stat"><strong>8</strong><span>studies</span></div>
+      <div class="stat"><strong>145</strong><span>patients</span></div>
+      <div class="stat"><strong>0.84M</strong><span>T cells analysed</span></div>
       <div class="stat"><strong>8</strong><span>working states</span></div>
     </div>
   </div>
@@ -47,7 +47,7 @@
 <section class="section" id="studies">
   <div class="container">
     <div class="heading"><p class="kicker">Studies</p><h2>Pick a study.</h2>
-      <p>198k cells in the browser, sampled evenly over sample types; counts are cells and patients in the analysis.</p></div>
+      <p>264k cells in the browser, sampled evenly over sample types; counts are cells and patients in the analysis.</p></div>
     <div class="study-grid">
 <article class="study-card">
   <div class="study-top"><h3>Haradhvala 2022</h3><span class="tag">T-cell receptors</span></div>
@@ -97,6 +97,22 @@
   <div class="study-links"><a class="button button-dark" href="browser.html?ds=geyer2025">Open in browser</a>
   <a class="link" href="https://doi.org/10.1182/blood.2025029532">Paper</a><a class="link" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE294601">GSE294601</a></div>
 </article>
+<article class="study-card">
+  <div class="study-top"><h3>Yu 2025</h3></div>
+  <p class="study-sub">lymphoma, axi-cel and tisa-cel products</p>
+  <dl class="study-nums"><div><dt>cells</dt><dd>155,592</dd></div><div><dt>patients</dt><dd>57</dd></div><div><dt>in browser</dt><dd>33k</dd></div></dl>
+  <div class="chips"><span class="chip"><i style="background:#362FD9"></i>infusion product</span></div>
+  <div class="study-links"><a class="button button-dark" href="browser.html?ds=yu2025">Open in browser</a>
+  <a class="link" href="https://doi.org/10.1136/jitc-2025-011807">Paper</a><a class="link" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE297676">GSE297676</a></div>
+</article>
+<article class="study-card">
+  <div class="study-top"><h3>Steffin 2025</h3><span class="tag">T-cell receptors</span></div>
+  <p class="study-sub">solid tumours, GPC3 CAR with or without IL-15</p>
+  <dl class="study-nums"><div><dt>cells</dt><dd>102,022</dd></div><div><dt>patients</dt><dd>24</dd></div><div><dt>in browser</dt><dd>33k</dd></div></dl>
+  <div class="chips"><span class="chip"><i style="background:#362FD9"></i>infusion product</span><span class="chip"><i style="background:#E63946"></i>after infusion: CAR+ sorted</span><span class="chip"><i style="background:#b5523b"></i>after infusion: unsorted blood</span></div>
+  <div class="study-links"><a class="button button-dark" href="browser.html?ds=steffin2025">Open in browser</a>
+  <a class="link" href="https://doi.org/10.1038/s41586-024-08261-8">Paper</a><a class="link" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253352">GSE253352</a></div>
+</article>
     </div>
   </div>
 </section>
@@ -106,7 +122,7 @@
     <div class="heading"><p class="kicker">How to use it</p><h2>Three steps.</h2></div>
     <ol class="steps">
       <li><span class="step-n">1</span><h3>Open a study</h3><p>Two layouts: the study's own UMAP and a Harmony UMAP corrected for sample batch.</p></li>
-      <li><span class="step-n">2</span><h3>Colour by a field</h3><p>Sample type, patient, day, product, response, working state, CellTypist type, clone, CAR status.</p></li>
+      <li><span class="step-n">2</span><h3>Colour by a field</h3><p>Sample type, patient, day, product, working state, CellTypist type, clone, CAR status, and the patient's response, progression and toxicity grades.</p></li>
       <li><span class="step-n">3</span><h3>Search a gene</h3><p>The Gene tab shows expression per cell; Cluster Markers lists the top genes per working state.</p></li>
     </ol>
   </div>
@@ -134,11 +150,59 @@
   </div>
 </section>
 
-<section class="section section-soft" id="response">
+<section class="section section-soft" id="endpoints">
   <div class="container">
-    <div class="heading"><p class="kicker">Products and response</p><h2>What in the product goes with response?</h2>
-      <p>Gene programs shared across studies, scored per product. Yu 2025 has products only and is not in the browser.</p></div>
+    <div class="heading"><p class="kicker">Clinical endpoints</p><h2>Explore outcomes in the browser.</h2>
+      <p>Each patient's endpoints, as reported in the paper, supplement or GEO record, are cell fields. Click a field to open the study coloured by it; the number is patients with a value.</p></div>
     <div class="table-wrap"><table>
+      <thead><tr><th>Study</th><th>Patients</th><th>Endpoint fields</th></tr></thead>
+      <tbody>
+<tr><th>Haradhvala 2022</th><td>32</td><td class="ep-cell"><a class="ep-chip" href="browser.html?ds=haradhvala2022&meta=Response%20at%206%20months">Response at 6 months <b>32</b></a><a class="ep-chip" href="browser.html?ds=haradhvala2022&meta=Response%20at%20first%20scan">Response at first scan <b>32</b></a><a class="ep-chip" href="browser.html?ds=haradhvala2022&meta=Progression">Progression <b>32</b></a><a class="ep-chip" href="browser.html?ds=haradhvala2022&meta=Days%20to%20progression%20or%20last%20follow-up">Days to progression or last follow-up <b>32</b></a></td></tr>
+<tr><th>Maurer 2024</th><td>10</td><td class="ep-cell"><a class="ep-chip" href="browser.html?ds=maurer2024&meta=Durable%20response%20at%201%20year">Durable response at 1 year <b>6</b></a><a class="ep-chip" href="browser.html?ds=maurer2024&meta=Response%20at%20month%201">Response at month 1 <b>10</b></a><a class="ep-chip" href="browser.html?ds=maurer2024&meta=Progression">Progression <b>9</b></a><a class="ep-chip" href="browser.html?ds=maurer2024&meta=Death%20within%201%20year">Death within 1 year <b>9</b></a></td></tr>
+<tr><th>Sheih 2020</th><td>4</td><td class="ep-cell"><a class="ep-chip" href="browser.html?ds=sheih2020&meta=Best%20response">Best response <b>4</b></a><a class="ep-chip" href="browser.html?ds=sheih2020&meta=CRS%20grade">CRS grade <b>4</b></a><a class="ep-chip" href="browser.html?ds=sheih2020&meta=Neurotoxicity%20grade">Neurotoxicity grade <b>4</b></a><a class="ep-chip" href="browser.html?ds=sheih2020&meta=Progression">Progression <b>4</b></a></td></tr>
+<tr><th>Cao 2025</th><td>7</td><td class="ep-cell"><a class="ep-chip" href="browser.html?ds=cao2025&meta=Best%20response">Best response <b>7</b></a><a class="ep-chip" href="browser.html?ds=cao2025&meta=CRS%20grade">CRS grade <b>7</b></a><a class="ep-chip" href="browser.html?ds=cao2025&meta=ICANS%20grade">ICANS grade <b>7</b></a><a class="ep-chip" href="browser.html?ds=cao2025&meta=Survival">Survival <b>7</b></a></td></tr>
+<tr><th>Wang 2023</th><td>6</td><td class="ep-cell"><a class="ep-chip" href="browser.html?ds=wang2023&meta=Response%20%28GEO%20sample%20labels%29">Response (GEO sample labels) <b>6</b></a></td></tr>
+<tr><th>Geyer 2025</th><td>5</td><td class="ep-cell"><a class="ep-chip" href="browser.html?ds=geyer2025&meta=Response%20at%20week%202">Response at week 2 <b>5</b></a><a class="ep-chip" href="browser.html?ds=geyer2025&meta=CRS%20grade">CRS grade <b>5</b></a><a class="ep-chip" href="browser.html?ds=geyer2025&meta=ICANS%20grade">ICANS grade <b>5</b></a><a class="ep-chip" href="browser.html?ds=geyer2025&meta=Dose-limiting%20toxicity">Dose-limiting toxicity <b>5</b></a></td></tr>
+<tr><th>Yu 2025</th><td>57</td><td class="ep-cell"><a class="ep-chip" href="browser.html?ds=yu2025&meta=Durable%20response">Durable response <b>57</b></a><a class="ep-chip" href="browser.html?ds=yu2025&meta=CRS%20%28author%20groups%29">CRS (author groups) <b>57</b></a><a class="ep-chip" href="browser.html?ds=yu2025&meta=ICANS%20%28author%20groups%29">ICANS (author groups) <b>57</b></a></td></tr>
+<tr><th>Steffin 2025</th><td>24</td><td class="ep-cell"><a class="ep-chip" href="browser.html?ds=steffin2025&meta=Best%20response">Best response <b>24</b></a><a class="ep-chip" href="browser.html?ds=steffin2025&meta=Disease%20control">Disease control <b>24</b></a></td></tr>
+      </tbody></table></div>
+
+    <h3 class="sub-h">Do the literature's markers of outcome hold?</h3>
+    <div class="table-wrap"><table class="ep-table">
+      <thead><tr><th>Tested before looking</th><th>Haradhvala 2022</th><th>Yu 2025</th><th>Steffin 2025</th><th>Pooled, independent cohorts</th></tr></thead>
+      <tbody>
+<tr><th>CD8 naive/memory + CD4 naive/CM, share of T cells, product<small class="expect">expected: higher in responders</small></th><td class="auc lo" style="--d:0.15"><strong>0.42</strong><small>p 0.74 &middot; n 30</small></td><td class="auc hi" style="--d:0.06"><strong>0.53</strong><small>p 0.38 &middot; n 57</small></td><td class="auc lo" style="--d:0.29"><strong>0.35</strong><small>p 0.88 &middot; n 24</small></td><td class="auc lo" style="--d:0.02"><strong>0.49</strong><small>p 0.57 &middot; n 111</small></td></tr>
+<tr><th>CD8 naive/memory, share of CD8 cells, product<small class="expect">expected: higher in responders</small></th><td class="auc lo" style="--d:0.25"><strong>0.37</strong><small>p 0.92 &middot; n 30</small></td><td class="auc lo" style="--d:0.10"><strong>0.45</strong><small>p 0.72 &middot; n 57</small></td><td class="auc hi" style="--d:0.29"><strong>0.65</strong><small>p 0.14 &middot; n 24</small></td><td class="auc lo" style="--d:0.08"><strong>0.46</strong><small>p 0.73 &middot; n 111</small></td></tr>
+<tr><th>CellTypist CD4 + CD8 naive/CM, share of T cells, product<small class="expect">expected: higher in responders</small></th><td class="auc hi" style="--d:0.13"><strong>0.57</strong><small>p 0.3 &middot; n 30</small></td><td class="auc hi sig" style="--d:0.35"><strong>0.67</strong><small>p 0.023 &middot; n 57</small></td><td class="auc lo" style="--d:0.44"><strong>0.28</strong><small>p 0.97 &middot; n 24</small></td><td class="auc hi" style="--d:0.22"><strong>0.61</strong><small>p 0.053 &middot; n 111</small></td></tr>
+<tr><th>CD8 naive/memory + CD4 naive/CM, share of T cells, blood before manufacture<small class="expect">expected: higher in responders</small></th><td class="auc hi" style="--d:0.11"><strong>0.56</strong><small>p 0.44 &middot; n 12</small></td><td class="na">&ndash;</td><td class="na">&ndash;</td><td class="na">&ndash;</td></tr>
+<tr><th>CD4 FOXP3+, share of T cells, product<small class="expect">expected: lower in responders</small></th><td class="auc lo sig" style="--d:0.42"><strong>0.29</strong><small>p 0.039 &middot; n 30</small><em class="src">source</em></td><td class="auc lo" style="--d:0.26"><strong>0.37</strong><small>p 0.068 &middot; n 57</small></td><td class="auc lo" style="--d:0.00"><strong>0.50</strong><small>p 0.53 &middot; n 24</small></td><td class="auc lo" style="--d:0.22"><strong>0.39</strong><small>p 0.075 &middot; n 81</small></td></tr>
+<tr><th>CellTypist Treg, share of T cells, product<small class="expect">expected: lower in responders</small></th><td class="auc lo" style="--d:0.30"><strong>0.35</strong><small>p 0.1 &middot; n 30</small><em class="src">source</em></td><td class="auc lo sig" style="--d:0.29"><strong>0.35</strong><small>p 0.044 &middot; n 57</small></td><td class="auc lo" style="--d:0.26"><strong>0.37</strong><small>p 0.09 &middot; n 24</small></td><td class="auc lo sig" style="--d:0.29"><strong>0.36</strong><small>p 0.028 &middot; n 81</small></td></tr>
+<tr><th>CD4 FOXP3+, share of T cells, CAR+ blood after infusion<small class="expect">expected: lower in responders</small></th><td class="auc hi" style="--d:0.07"><strong>0.53</strong><small>p 0.63 &middot; n 22</small></td><td class="na">&ndash;</td><td class="na">&ndash;</td><td class="na">&ndash;</td></tr>
+      </tbody></table></div>
+    <p class="note">Memory-like cells (Fraietta 2018, Deng 2020): more in responders. Treg (Good 2022, Haradhvala 2022): fewer in responders. AUC within product; p one-sided in the expected direction, labels shuffled within product. &ldquo;Source&rdquo;: the study that first reported it, so not counted as a replication. Endpoints: Haradhvala response at 6 months, Yu durable response, Steffin disease control (PR or SD vs PD).</p>
+
+    <h3 class="sub-h">How much do the working states explain?</h3>
+    <div class="table-wrap"><table class="ep-table">
+      <thead><tr><th>Product feature</th><th>Haradhvala<br>response</th><th>Yu<br>durable response</th><th>Yu<br>severe CRS</th><th>Yu<br>high ICANS</th><th>Steffin<br>disease control</th></tr></thead>
+      <tbody>
+<tr><th><span class="dot" style="background:#e6550d"></span>CD8 GZMK+ effector</th><td class="auc hi" style="--d:0.34"><strong>0.67</strong><small>q 0.24</small></td><td class="auc hi" style="--d:0.19"><strong>0.59</strong><small>q 0.52</small></td><td class="auc hi" style="--d:0.17"><strong>0.58</strong><small>q 0.71</small></td><td class="auc lo" style="--d:0.10"><strong>0.45</strong><small>q 0.84</small></td><td class="auc hi" style="--d:0.19"><strong>0.60</strong><small>q 0.81</small></td></tr>
+<tr><th><span class="dot" style="background:#a50f15"></span>CD8 activated</th><td class="auc hi" style="--d:0.32"><strong>0.66</strong><small>q 0.24</small></td><td class="auc hi" style="--d:0.25"><strong>0.63</strong><small>q 0.44</small></td><td class="auc hi" style="--d:0.23"><strong>0.61</strong><small>q 0.66</small></td><td class="auc lo" style="--d:0.15"><strong>0.43</strong><small>q 0.83</small></td><td class="auc lo" style="--d:0.32"><strong>0.34</strong><small>q 0.67</small></td></tr>
+<tr><th><span class="dot" style="background:#fdae6b"></span>CD8 naive/memory</th><td class="auc lo" style="--d:0.25"><strong>0.37</strong><small>q 0.24</small></td><td class="auc hi" style="--d:0.04"><strong>0.52</strong><small>q 0.82</small></td><td class="auc hi" style="--d:0.21"><strong>0.60</strong><small>q 0.66</small></td><td class="auc lo" style="--d:0.08"><strong>0.46</strong><small>q 0.84</small></td><td class="auc lo" style="--d:0.06"><strong>0.47</strong><small>q 0.97</small></td></tr>
+<tr><th><span class="dot" style="background:#c7a20a"></span>CD8 cytotoxic NK-like</th><td class="auc hi" style="--d:0.44"><strong>0.72</strong><small>q 0.22</small></td><td class="auc hi" style="--d:0.12"><strong>0.56</strong><small>q 0.72</small></td><td class="auc lo" style="--d:0.11"><strong>0.45</strong><small>q 0.78</small></td><td class="auc lo" style="--d:0.04"><strong>0.48</strong><small>q 0.84</small></td><td class="auc lo" style="--d:0.12"><strong>0.44</strong><small>q 0.94</small></td></tr>
+<tr><th><span class="dot" style="background:#3182bd"></span>CD4 activated</th><td class="auc lo" style="--d:0.32"><strong>0.34</strong><small>q 0.24</small></td><td class="auc lo" style="--d:0.23"><strong>0.39</strong><small>q 0.46</small></td><td class="auc hi" style="--d:0.10"><strong>0.55</strong><small>q 0.78</small></td><td class="auc hi" style="--d:0.22"><strong>0.61</strong><small>q 0.65</small></td><td class="auc hi" style="--d:0.09"><strong>0.54</strong><small>q 0.97</small></td></tr>
+<tr><th><span class="dot" style="background:#31a354"></span>CD4 IL7R+ memory</th><td class="auc lo" style="--d:0.00"><strong>0.50</strong><small>q 1</small></td><td class="auc lo" style="--d:0.06"><strong>0.47</strong><small>q 0.82</small></td><td class="auc lo" style="--d:0.09"><strong>0.46</strong><small>q 0.78</small></td><td class="auc hi" style="--d:0.32"><strong>0.66</strong><small>q 0.54</small></td><td class="auc hi" style="--d:0.47"><strong>0.74</strong><small>q 0.6</small></td></tr>
+<tr><th><span class="dot" style="background:#9ecae1"></span>CD4 naive/CM</th><td class="auc lo" style="--d:0.15"><strong>0.42</strong><small>q 0.59</small></td><td class="auc hi" style="--d:0.08"><strong>0.54</strong><small>q 0.82</small></td><td class="auc hi" style="--d:0.29"><strong>0.64</strong><small>q 0.66</small></td><td class="auc hi" style="--d:0.06"><strong>0.53</strong><small>q 0.84</small></td><td class="auc lo" style="--d:0.38"><strong>0.31</strong><small>q 0.67</small></td></tr>
+<tr><th><span class="dot" style="background:#756bb1"></span>CD4 FOXP3+</th><td class="auc lo" style="--d:0.42"><strong>0.29</strong><small>q 0.24</small></td><td class="auc lo" style="--d:0.26"><strong>0.37</strong><small>q 0.44</small></td><td class="auc lo" style="--d:0.05"><strong>0.48</strong><small>q 0.79</small></td><td class="auc hi" style="--d:0.24"><strong>0.62</strong><small>q 0.65</small></td><td class="auc lo" style="--d:0.00"><strong>0.50</strong><small>q 1</small></td></tr>
+<tr><th><span class="dot" style="background:#9ca3af"></span>CD8 share of T cells</th><td class="auc hi sig" style="--d:0.70"><strong>0.85</strong><small>q 0.012</small></td><td class="auc hi" style="--d:0.28"><strong>0.64</strong><small>q 0.44</small></td><td class="auc hi" style="--d:0.06"><strong>0.53</strong><small>q 0.79</small></td><td class="auc lo" style="--d:0.31"><strong>0.34</strong><small>q 0.54</small></td><td class="auc lo" style="--d:0.26"><strong>0.37</strong><small>q 0.76</small></td></tr>
+      <tr class="lineage-row"><th colspan="6">Models, scored on held-out pairs of patients</th></tr>
+<tr><th>All states (held out)</th><td class="auc hi" style="--d:0.38"><strong>0.69</strong><small>p 0.11</small></td><td class="auc hi" style="--d:0.05"><strong>0.52</strong><small>p 0.44</small></td><td class="auc hi" style="--d:0.13"><strong>0.57</strong><small>p 0.3</small></td><td class="auc lo" style="--d:0.08"><strong>0.46</strong><small>p 0.64</small></td><td class="auc hi" style="--d:0.03"><strong>0.51</strong><small>p 0.51</small></td></tr>
+<tr><th>Genes per cell only (held out)</th><td class="auc hi" style="--d:0.08"><strong>0.54</strong><small>p 0.55</small></td><td class="auc hi sig" style="--d:0.40"><strong>0.70</strong><small>p 0.02</small></td><td class="auc hi" style="--d:0.23"><strong>0.61</strong><small>p 0.16</small></td><td class="auc lo" style="--d:0.47"><strong>0.27</strong><small>p 0.85</small></td><td class="auc lo" style="--d:0.44"><strong>0.28</strong><small>p 0.84</small></td></tr>
+<tr><th>States and genes per cell (held out)</th><td class="auc hi" style="--d:0.30"><strong>0.65</strong><small>p 0.13</small></td><td class="auc hi" style="--d:0.25"><strong>0.62</strong><small>p 0.13</small></td><td class="auc hi" style="--d:0.19"><strong>0.60</strong><small>p 0.18</small></td><td class="auc lo" style="--d:0.11"><strong>0.44</strong><small>p 0.68</small></td><td class="auc hi" style="--d:0.03"><strong>0.51</strong><small>p 0.45</small></td></tr>
+      </tbody></table></div>
+    <p class="note">Share of the product's T cells in each working state. AUC within product: above 0.5 (orange) = higher with the endpoint (response, severe CRS, high ICANS), below (blue) = lower; q: Benjamini&ndash;Hochberg over the row block. Models: L2 logistic regression on the state shares, genes per cell, or both, each responder&ndash;non-responder pair held out in turn; p from label shuffles.</p>
+
+    <h3 class="sub-h">Gene programs and response</h3>
+    <div class="table-wrap"><table class="ep-table">
       <thead><tr><th>Product feature</th><th>Haradhvala 2022 <span style='text-transform:none;letter-spacing:0'>(30 products)</span></th><th>Yu 2025 <span style='text-transform:none;letter-spacing:0'>(57 products)</span></th><th>Both studies</th></tr></thead>
       <tbody>
 <tr><th>CD8 share of T cells</th><td class="auc hi sig" style="--d:0.70"><strong>0.85</strong><small>q 0.02</small></td><td class="auc hi" style="--d:0.23"><strong>0.61</strong><small>q 0.5</small></td><td class="auc hi" style="--d:0.32"><strong>0.66</strong><small>q 0.25</small></td></tr>
@@ -152,7 +216,7 @@
 <tr><th>RRM2/UBE2C/MKI67 program (cell cycle)</th><td class="auc hi" style="--d:0.28"><strong>0.64</strong><small>q 0.77</small></td><td class="auc hi" style="--d:0.08"><strong>0.54</strong><small>q 0.71</small></td><td class="auc hi" style="--d:0.12"><strong>0.56</strong><small>q 0.65</small></td></tr>
 <tr><th>Genes per cell (quality)</th><td class="auc hi" style="--d:0.19"><strong>0.59</strong><small>q 1</small></td><td class="auc lo" style="--d:0.39"><strong>0.30</strong><small>q 0.23</small></td><td class="auc lo" style="--d:0.28"><strong>0.36</strong><small>q 0.29</small></td></tr>
       </tbody></table></div>
-    <p class="note">AUC within product (axi-cel, tisa-cel): above 0.5 (orange) = higher in responders, below (blue) = lower. Underlined: q &lt; 0.05, Benjamini&ndash;Hochberg.</p>
+    <p class="note">Gene programs shared across studies, scored per product. AUC within product (axi-cel, tisa-cel); underlined: q &lt; 0.05, Benjamini&ndash;Hochberg.</p>
   </div>
 </section>
 
@@ -168,6 +232,8 @@
 <div><p style="margin:0"><strong>Cao 2025</strong><small>Cao et al., Nature Communications 16:4205, 2025</small></p><span><a href="https://doi.org/10.1038/s41467-025-59298-w">Paper</a> &nbsp; <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE207192">GSE207192</a></span></div>
 <div><p style="margin:0"><strong>Wang 2023</strong><small>Wang et al., Signal Transduction and Targeted Therapy 8:409, 2023</small></p><span><a href="https://doi.org/10.1038/s41392-023-01659-2">Paper</a> &nbsp; <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE243325">GSE243325</a></span></div>
 <div><p style="margin:0"><strong>Geyer 2025</strong><small>Geyer et al., Blood 146:3163–3174, 2025</small></p><span><a href="https://doi.org/10.1182/blood.2025029532">Paper</a> &nbsp; <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE294601">GSE294601</a></span></div>
+<div><p style="margin:0"><strong>Yu 2025</strong><small>Yu et al., Journal for ImmunoTherapy of Cancer 13(7), 2025</small></p><span><a href="https://doi.org/10.1136/jitc-2025-011807">Paper</a> &nbsp; <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE297676">GSE297676</a></span></div>
+<div><p style="margin:0"><strong>Steffin 2025</strong><small>Steffin et al., Nature 637:940–946, 2025</small></p><span><a href="https://doi.org/10.1038/s41586-024-08261-8">Paper</a> &nbsp; <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253352">GSE253352</a></span></div>
     </div>
   </div>
 </section>
