@@ -1,6 +1,6 @@
 {
   "title": "Good 2022 · lymphoma, CAR+ blood on day 7 after axi-cel",
-  "abstract": "T cells of the shared types (CD4 naive/CM, CD4 effector/EM, Treg, CD8 naive/CM, CD8 effector/EM) passing the quality filter (at least 200 genes, at most 20% mitochondrial reads), 33,000 cells subsampled evenly over sample types. Genes: the 3,000 most variable here plus the markers used in the analysis (3,043 in total), log of counts per 10,000 + 1. Clone-informed states: 4 CD8 and 4 CD4 states, built within each lineage on Haradhvala clones and mapped to every study.",
+  "abstract": "33,000 quality-filtered T cells, sampled evenly over sample types. Colour by Clone-informed state for the 8 T-cell states shared by all studies. Expression: log(counts per 10,000 + 1), 3,044 genes.",
   "paper_url": "https://doi.org/10.1038/s41591-022-01960-7 Good et al., Nature Medicine 28:1860–1871, 2022",
   "geo_series": "GSE168940",
   "inDir": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/good2022",

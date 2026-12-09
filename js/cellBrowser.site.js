@@ -1814,7 +1814,7 @@ var cellbrowser = function() {
         if (hideCount!==0)
             $('#tpDatasetCount').text("(filters active, "+shownCount+" datasets shown)");
         else
-            $('#tpDatasetCount').text("("+shownCount+" dataset collections)");
+            $('#tpDatasetCount').text("("+shownCount+" studies)");
 
         // note next to the "Filters" header, so active filters are visible when it is collapsed
         var noteEl = $('#tpFilterNote');
@@ -2094,7 +2094,7 @@ var cellbrowser = function() {
                 doFilters = true;
 
             noteLines.push("<div style='margin-bottom:6px; display:flex; align-items:center; gap:8px'>" +
-                "<input id='tpDatasetSearch' type='search' placeholder='Search datasets...' " +
+                "<input id='tpDatasetSearch' type='search' placeholder='Search studies' " +
                 "style='width:250px; padding:4px 8px; font-size:13px; border:1px solid #ccc; border-radius:3px'>" +
                 "<span id='tpDatasetCount' style='white-space:nowrap; color:#666; font-size:12px'></span>" +
                 "</div>");

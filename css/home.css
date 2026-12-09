@@ -114,6 +114,11 @@ th small.expect { color: #8a877d; display: block; font-size: .7rem; font-weight:
 .ep-table thead th:first-child { text-align: left; }
 .ep-table tbody th { max-width: 300px; min-width: 200px; white-space: normal; }
 .ep-table td, .ep-table th { padding: 12px 10px; }
+.howto { background: #fff; border: 1px solid var(--line); border-radius: 14px; color: #3f3d37; font-size: .9rem; line-height: 1.7; margin: 44px 0 0; padding: 14px 18px; }
+.sw { border-radius: 3px; display: inline-block; height: 11px; margin-right: 5px; vertical-align: -1px; width: 11px; }
+.sw.hi { background: rgba(232, 89, 12, .5); }
+.sw.lo { background: rgba(43, 108, 176, .5); }
+.finding { color: var(--ink); font-size: .92rem; line-height: 1.6; margin: 0 0 14px; max-width: 900px; }
 .note { color: var(--muted); font-size: .84rem; line-height: 1.65; margin: 16px 0 0; max-width: 900px; }
 
 .data-section { background: #f6e2d4; }

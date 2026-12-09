@@ -13,7 +13,7 @@
       var bar = document.querySelector("#tpMenuBar .container-fluid");
       var r = document.createElement("div");
       r.className = "cb-right";
-      r.innerHTML = '<a href="./#studies">Studies</a><a href="./#states">States</a><a href="./#endpoints">Endpoints</a><a class="cb-home" href="./">Home</a>';
+      r.innerHTML = '<a href="./#studies">Studies</a><a href="./#states">States</a><a href="./#endpoints">Outcomes</a><a class="cb-home" href="./">Home</a>';
       bar.appendChild(r);
     }
     var s = document.querySelector("#tpMenuBar .cb-study"), t = document.getElementById("mpTitle");
