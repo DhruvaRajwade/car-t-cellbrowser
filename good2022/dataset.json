@@ -1,0 +1,476 @@
+{
+  "fileVersions": {
+    "inMeta": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/good2022/meta.tsv",
+      "md5": "23b8579041",
+      "size": 5974596,
+      "mtime": "2026-12-09 05:06:29"
+    },
+    "colors:Clone-informed state": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/good2022/colors_state.tsv",
+      "md5": "69093a7a10",
+      "size": 191,
+      "mtime": "2026-12-09 05:06:29"
+    },
+    "outMeta": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/site/good2022/meta.tsv",
+      "md5": "9942b97843",
+      "size": 3400553,
+      "mtime": "2026-12-09 05:06:31"
+    },
+    "inMatrix": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/good2022/matrix.mtx.gz",
+      "md5": "b5b4accb90",
+      "size": 156512393,
+      "mtime": "2026-12-09 05:06:26"
+    },
+    "barcodes": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/good2022/barcodes.tsv.gz",
+      "md5": "c8f6ca93ba",
+      "size": 141056,
+      "mtime": "2026-12-09 05:02:40"
+    },
+    "features": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/good2022/features.tsv.gz",
+      "md5": "2bd62096f4",
+      "size": 22811,
+      "mtime": "2026-12-09 05:02:39"
+    },
+    "exprMatrix": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/site/good2022/exprMatrix.json",
+      "md5": "5e9e47b708",
+      "size": 134112,
+      "mtime": "2026-12-09 05:07:16"
+    },
+    "outMatrix": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/site/good2022/matrix.mtx.gz",
+      "md5": "b5b4accb90",
+      "size": 156512393,
+      "mtime": "2026-12-09 05:06:32"
+    },
+    "desc": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/good2022/desc.conf",
+      "md5": "018a72071a",
+      "size": 688,
+      "mtime": "2026-12-09 05:06:29"
+    },
+    "conf": {
+      "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/good2022/cellbrowser.conf",
+      "md5": "7a5ea3a65c",
+      "size": 1290,
+      "mtime": "2026-12-09 05:06:29"
+    }
+  },
+  "sampleCount": 33000,
+  "matrixWasFiltered": false,
+  "metaFields": [
+    {
+      "name": "cellId",
+      "label": "cellId",
+      "type": "uniqueString",
+      "maxSize": 24,
+      "diffValCount": 33000,
+      "md5": "34a7597285"
+    },
+    {
+      "name": "Patient",
+      "label": "Patient",
+      "type": "enum",
+      "valCounts": [
+        [
+          "pt245",
+          10905
+        ],
+        [
+          "pt253",
+          6271
+        ],
+        [
+          "pt110",
+          5431
+        ],
+        [
+          "pt125",
+          2677
+        ],
+        [
+          "pt116",
+          2154
+        ],
+        [
+          "pt263",
+          2090
+        ],
+        [
+          "pt276",
+          1790
+        ],
+        [
+          "pt282",
+          1368
+        ],
+        [
+          "pt129",
+          314
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 9,
+      "md5": "d347565ce2"
+    },
+    {
+      "name": "Responseat6months",
+      "label": "Response at 6 months",
+      "type": "enum",
+      "valCounts": [
+        [
+          "CR",
+          16847
+        ],
+        [
+          "conflicting labels",
+          10905
+        ],
+        [
+          "PD",
+          5248
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 3,
+      "md5": "038da3b15e"
+    },
+    {
+      "name": "Responseat3months",
+      "label": "Response at 3 months",
+      "type": "enum",
+      "valCounts": [
+        [
+          "CR",
+          18637
+        ],
+        [
+          "conflicting labels",
+          10905
+        ],
+        [
+          "PD",
+          3458
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 3,
+      "md5": "751e317860"
+    },
+    {
+      "name": "Progression",
+      "label": "Progression",
+      "type": "enum",
+      "valCounts": [
+        [
+          "no",
+          27752
+        ],
+        [
+          "yes",
+          5248
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 2,
+      "md5": "1bdc306e79"
+    },
+    {
+      "name": "CRSgrade",
+      "label": "CRS grade",
+      "arrType": "float32",
+      "type": "int",
+      "diffValCount": 2,
+      "md5": "92d3038d62"
+    },
+    {
+      "name": "ICANSgrade",
+      "label": "ICANS grade",
+      "arrType": "float32",
+      "type": "int",
+      "diffValCount": 3,
+      "md5": "24bda1ee3d"
+    },
+    {
+      "name": "CloneMinusinformedstate",
+      "label": "Clone-informed state",
+      "type": "enum",
+      "colors": [
+        "a50f15",
+        "31a354",
+        "e6550d",
+        "c7a20a",
+        "3182bd",
+        "fdae6b",
+        "9ecae1",
+        "756bb1"
+      ],
+      "valCounts": [
+        [
+          "CD8 activated",
+          8218
+        ],
+        [
+          "CD4 IL7R+ memory",
+          6700
+        ],
+        [
+          "CD8 GZMK+ effector",
+          4625
+        ],
+        [
+          "CD8 cytotoxic NK-like",
+          3207
+        ],
+        [
+          "CD4 activated",
+          3029
+        ],
+        [
+          "CD8 naive/memory",
+          2920
+        ],
+        [
+          "CD4 naive/CM",
+          2697
+        ],
+        [
+          "CD4 FOXP3+",
+          1604
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 8,
+      "md5": "860cc72620"
+    },
+    {
+      "name": "CellTypisttypecorrected",
+      "label": "CellTypist type (corrected)",
+      "type": "enum",
+      "valCounts": [
+        [
+          "CD8 effector/EM",
+          18473
+        ],
+        [
+          "CD4 effector/EM",
+          10766
+        ],
+        [
+          "Treg",
+          1784
+        ],
+        [
+          "CD4 naive/CM",
+          1480
+        ],
+        [
+          "CD8 naive/CM",
+          497
+        ]
+      ],
+      "arrType": "Uint8",
+      "diffValCount": 5,
+      "md5": "dc9340f396"
+    },
+    {
+      "name": "Genesdetected",
+      "label": "Genes detected",
+      "arrType": "float32",
+      "type": "int",
+      "diffValCount": 4832,
+      "md5": "0670def693"
+    },
+    {
+      "name": "UMIs",
+      "label": "UMIs",
+      "arrType": "float32",
+      "type": "float",
+      "diffValCount": 13820,
+      "md5": "068300fee8"
+    },
+    {
+      "name": "Percmitochondrial",
+      "label": "% mitochondrial",
+      "arrType": "float32",
+      "type": "float",
+      "diffValCount": 1797,
+      "md5": "3de2d86222"
+    }
+  ],
+  "matrixArrType": "Float32",
+  "labelField": "Clone-informed state",
+  "coords": [
+    {
+      "name": "coords_0",
+      "shortLabel": "UMAP, this study",
+      "md5": "fef4610417",
+      "gzip": true,
+      "minX": -8.239636,
+      "maxX": 10.150848,
+      "minY": -2.2746572,
+      "maxY": 18.402336,
+      "type": "Float32",
+      "textFname": "UMAP_this_study.coords.tsv.gz",
+      "labelMd5": "d41d8cd98f"
+    },
+    {
+      "name": "coords_1",
+      "shortLabel": "UMAP, Harmony on sample batch",
+      "md5": "b18ec6e94a",
+      "gzip": true,
+      "minX": -6.558633,
+      "maxX": 12.2474375,
+      "minY": -1.2449335,
+      "maxY": 15.920656,
+      "type": "Float32",
+      "textFname": "UMAP_Harmony_on_sample_batch.coords.tsv.gz",
+      "labelMd5": "d41d8cd98f"
+    }
+  ],
+  "hasFiles": [
+    "datasetDesc"
+  ],
+  "topMarkers": {
+    "CD4 FOXP3+": [
+      "FOXP3",
+      "BTG1",
+      "FCMR",
+      "IL2RA",
+      "HLA-A"
+    ],
+    "CD4 IL7R+ memory": [
+      "CD4",
+      "ACTG1",
+      "ACTB",
+      "IL7R",
+      "S100A10"
+    ],
+    "CD4 activated": [
+      "MTRNR2L12",
+      "CD4",
+      "HIST1H1E",
+      "TUBA1B",
+      "MT-CO1"
+    ],
+    "CD4 naive/CM": [
+      "LTB",
+      "TCF7",
+      "IL7R",
+      "NOSIP",
+      "RPS8"
+    ],
+    "CD8 GZMK+ effector": [
+      "NKG7",
+      "CCL5",
+      "GZMH",
+      "CD8A",
+      "GZMB"
+    ],
+    "CD8 activated": [
+      "CD8A",
+      "CD8B",
+      "GNLY",
+      "PRF1",
+      "KLRK1"
+    ],
+    "CD8 cytotoxic NK-like": [
+      "NKG7",
+      "CCL5",
+      "GZMH",
+      "CTSW",
+      "GZMB"
+    ],
+    "CD8 naive/memory": [
+      "HBB",
+      "MTRNR2L12",
+      "HIST1H1E",
+      "MT-CO1",
+      "MT-CO3"
+    ]
+  },
+  "markers": [
+    {
+      "name": "markers_0",
+      "shortLabel": "Cluster Markers",
+      "clusterList": [
+        "CD4 FOXP3+",
+        "CD4 IL7R+ memory",
+        "CD4 activated",
+        "CD4 naive/CM",
+        "CD8 GZMK+ effector",
+        "CD8 activated",
+        "CD8 cytotoxic NK-like",
+        "CD8 naive/memory"
+      ]
+    }
+  ],
+  "quickGenes": [
+    [
+      "ENSG00000010610|CD4"
+    ],
+    [
+      "ENSG00000153563|CD8A"
+    ],
+    [
+      "ENSG00000126353|CCR7"
+    ],
+    [
+      "ENSG00000188404|SELL"
+    ],
+    [
+      "ENSG00000081059|TCF7"
+    ],
+    [
+      "ENSG00000168685|IL7R"
+    ],
+    [
+      "ENSG00000113088|GZMK"
+    ],
+    [
+      "ENSG00000100453|GZMB"
+    ],
+    [
+      "ENSG00000180644|PRF1"
+    ],
+    [
+      "ENSG00000168329|CX3CR1"
+    ],
+    [
+      "ENSG00000134539|KLRD1"
+    ],
+    [
+      "ENSG00000049768|FOXP3"
+    ],
+    [
+      "ENSG00000134460|IL2RA"
+    ],
+    [
+      "ENSG00000204287|HLA-DRA"
+    ],
+    [
+      "ENSG00000148773|MKI67"
+    ],
+    [
+      "ENSG00000188389|PDCD1"
+    ],
+    [
+      "ENSG00000198846|TOX"
+    ],
+    [
+      "ENSG00000211829|TRDC"
+    ]
+  ],
+  "shortLabel": "Good 2022 · lymphoma, CAR+ blood on day 7 after axi-cel",
+  "defColorField": "Clone-informed state",
+  "dotplotCache": "dotplotCache.json",
+  "name": "good2022",
+  "firstBuildTime": "2026-12-09T06:07:17.537456",
+  "lastBuildTime": "2026-12-09T06:07:17.537468",
+  "md5": "e7ef6aa8d9"
+}

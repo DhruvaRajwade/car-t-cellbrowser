@@ -112,6 +112,8 @@ th small.expect { color: #8a877d; display: block; font-size: .7rem; font-weight:
 .sub-h { font-family: Manrope, sans-serif; font-size: 1.25rem; letter-spacing: -.02em; margin: 44px 0 14px; }
 .ep-table thead th { text-align: center; }
 .ep-table thead th:first-child { text-align: left; }
+.ep-table tbody th { max-width: 300px; min-width: 200px; white-space: normal; }
+.ep-table td, .ep-table th { padding: 12px 10px; }
 .note { color: var(--muted); font-size: .84rem; line-height: 1.65; margin: 16px 0 0; max-width: 900px; }
 
 .data-section { background: #f6e2d4; }

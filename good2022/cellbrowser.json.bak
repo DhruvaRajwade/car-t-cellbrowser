@@ -1,0 +1,34 @@
+{
+  "name": "good2022",
+  "shortLabel": "Good 2022 · lymphoma, CAR+ blood on day 7 after axi-cel",
+  "exprMatrix": "matrix.mtx.gz",
+  "meta": "meta.tsv",
+  "geneIdType": "auto",
+  "defColorField": "Clone-informed state",
+  "labelField": "Clone-informed state",
+  "enumFields": [
+    "Clone-informed state"
+  ],
+  "coords": [
+    {
+      "file": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/good2022/umap_own_coords.tsv",
+      "shortLabel": "UMAP, this study"
+    },
+    {
+      "file": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/good2022/umap_harmony_coords.tsv",
+      "shortLabel": "UMAP, Harmony on sample batch"
+    }
+  ],
+  "markers": [
+    {
+      "file": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/good2022/markers.tsv",
+      "shortLabel": "Cluster Markers"
+    }
+  ],
+  "quickGenesFile": "quickGenes.tsv",
+  "colors": {
+    "Clone-informed state": "colors_state.tsv",
+    "Sample class": "colors_class.tsv"
+  },
+  "inDir": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/good2022"
+}

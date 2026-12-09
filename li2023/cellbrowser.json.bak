@@ -1,0 +1,34 @@
+{
+  "name": "li2023",
+  "shortLabel": "Li 2023 · lymphoma, axi-cel products (24 patients also in Deng 2020)",
+  "exprMatrix": "matrix.mtx.gz",
+  "meta": "meta.tsv",
+  "geneIdType": "auto",
+  "defColorField": "Clone-informed state",
+  "labelField": "Clone-informed state",
+  "enumFields": [
+    "Clone-informed state"
+  ],
+  "coords": [
+    {
+      "file": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/li2023/umap_own_coords.tsv",
+      "shortLabel": "UMAP, this study"
+    },
+    {
+      "file": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/li2023/umap_harmony_coords.tsv",
+      "shortLabel": "UMAP, Harmony on sample batch"
+    }
+  ],
+  "markers": [
+    {
+      "file": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/li2023/markers.tsv",
+      "shortLabel": "Cluster Markers"
+    }
+  ],
+  "quickGenesFile": "quickGenes.tsv",
+  "colors": {
+    "Clone-informed state": "colors_state.tsv",
+    "Sample class": "colors_class.tsv"
+  },
+  "inDir": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/li2023"
+}
