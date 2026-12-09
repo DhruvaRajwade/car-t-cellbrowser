@@ -2,63 +2,63 @@
   "fileVersions": {
     "inMeta": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/good2022/meta.tsv",
-      "md5": "23b8579041",
-      "size": 5974596,
-      "mtime": "2026-12-09 05:06:29"
+      "md5": "d1fdeae64a",
+      "size": 5843736,
+      "mtime": "2026-12-09 05:19:40"
     },
     "colors:Clone-informed state": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/good2022/colors_state.tsv",
       "md5": "69093a7a10",
       "size": 191,
-      "mtime": "2026-12-09 05:06:29"
+      "mtime": "2026-12-09 05:19:40"
     },
     "outMeta": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/site/good2022/meta.tsv",
-      "md5": "9942b97843",
-      "size": 3400553,
-      "mtime": "2026-12-09 05:06:31"
+      "md5": "f48529ccd3",
+      "size": 3269693,
+      "mtime": "2026-12-09 05:19:41"
     },
     "inMatrix": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/good2022/matrix.mtx.gz",
-      "md5": "b5b4accb90",
+      "md5": "30ad0f01fa",
       "size": 156512393,
-      "mtime": "2026-12-09 05:06:26"
+      "mtime": "2026-12-09 05:19:37"
     },
     "barcodes": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/good2022/barcodes.tsv.gz",
-      "md5": "c8f6ca93ba",
+      "md5": "f63bdffe80",
       "size": 141056,
-      "mtime": "2026-12-09 05:02:40"
+      "mtime": "2026-12-09 05:14:27"
     },
     "features": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/good2022/features.tsv.gz",
-      "md5": "2bd62096f4",
+      "md5": "3309f3fe92",
       "size": 22811,
-      "mtime": "2026-12-09 05:02:39"
+      "mtime": "2026-12-09 05:14:26"
     },
     "exprMatrix": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/site/good2022/exprMatrix.json",
       "md5": "5e9e47b708",
       "size": 134112,
-      "mtime": "2026-12-09 05:07:16"
+      "mtime": "2026-12-09 05:20:35"
     },
     "outMatrix": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/site/good2022/matrix.mtx.gz",
-      "md5": "b5b4accb90",
+      "md5": "30ad0f01fa",
       "size": 156512393,
-      "mtime": "2026-12-09 05:06:32"
+      "mtime": "2026-12-09 05:19:43"
     },
     "desc": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/good2022/desc.conf",
       "md5": "018a72071a",
       "size": 688,
-      "mtime": "2026-12-09 05:06:29"
+      "mtime": "2026-12-09 05:19:40"
     },
     "conf": {
       "fname": "/work/FAC/FBM/DBC/mrapsoma/prometex/dhruva/car-t/data/processed/cellbrowser/input/good2022/cellbrowser.conf",
-      "md5": "7a5ea3a65c",
-      "size": 1290,
-      "mtime": "2026-12-09 05:06:29"
+      "md5": "0a691783c1",
+      "size": 1648,
+      "mtime": "2026-12-09 05:19:40"
     }
   },
   "sampleCount": 33000,
@@ -70,7 +70,7 @@
       "type": "uniqueString",
       "maxSize": 24,
       "diffValCount": 33000,
-      "md5": "34a7597285"
+      "md5": "e361a4663f"
     },
     {
       "name": "Patient",
@@ -116,7 +116,7 @@
       ],
       "arrType": "Uint8",
       "diffValCount": 9,
-      "md5": "d347565ce2"
+      "md5": "15eba2c03b"
     },
     {
       "name": "Responseat6months",
@@ -128,7 +128,7 @@
           16847
         ],
         [
-          "conflicting labels",
+          "not reported",
           10905
         ],
         [
@@ -138,7 +138,7 @@
       ],
       "arrType": "Uint8",
       "diffValCount": 3,
-      "md5": "038da3b15e"
+      "md5": "2d1b215676"
     },
     {
       "name": "Responseat3months",
@@ -150,7 +150,7 @@
           18637
         ],
         [
-          "conflicting labels",
+          "not reported",
           10905
         ],
         [
@@ -160,7 +160,7 @@
       ],
       "arrType": "Uint8",
       "diffValCount": 3,
-      "md5": "751e317860"
+      "md5": "b0fb8f65d2"
     },
     {
       "name": "Progression",
@@ -178,7 +178,7 @@
       ],
       "arrType": "Uint8",
       "diffValCount": 2,
-      "md5": "1bdc306e79"
+      "md5": "80b5e9b767"
     },
     {
       "name": "CRSgrade",
@@ -186,7 +186,7 @@
       "arrType": "float32",
       "type": "int",
       "diffValCount": 2,
-      "md5": "92d3038d62"
+      "md5": "56bfe0f25b"
     },
     {
       "name": "ICANSgrade",
@@ -194,7 +194,7 @@
       "arrType": "float32",
       "type": "int",
       "diffValCount": 3,
-      "md5": "24bda1ee3d"
+      "md5": "73f0c4e401"
     },
     {
       "name": "CloneMinusinformedstate",
@@ -246,7 +246,7 @@
       ],
       "arrType": "Uint8",
       "diffValCount": 8,
-      "md5": "860cc72620"
+      "md5": "87b737f6b0"
     },
     {
       "name": "CellTypisttypecorrected",
@@ -276,7 +276,7 @@
       ],
       "arrType": "Uint8",
       "diffValCount": 5,
-      "md5": "dc9340f396"
+      "md5": "f19e7cd121"
     },
     {
       "name": "Genesdetected",
@@ -284,7 +284,7 @@
       "arrType": "float32",
       "type": "int",
       "diffValCount": 4832,
-      "md5": "0670def693"
+      "md5": "f508b1ba7d"
     },
     {
       "name": "UMIs",
@@ -292,7 +292,7 @@
       "arrType": "float32",
       "type": "float",
       "diffValCount": 13820,
-      "md5": "068300fee8"
+      "md5": "5a2c893900"
     },
     {
       "name": "Percmitochondrial",
@@ -300,7 +300,7 @@
       "arrType": "float32",
       "type": "float",
       "diffValCount": 1797,
-      "md5": "3de2d86222"
+      "md5": "dc5de48ec1"
     }
   ],
   "matrixArrType": "Float32",
@@ -309,7 +309,7 @@
     {
       "name": "coords_0",
       "shortLabel": "UMAP, this study",
-      "md5": "fef4610417",
+      "md5": "2ec71dc6f7",
       "gzip": true,
       "minX": -8.239636,
       "maxX": 10.150848,
@@ -322,7 +322,7 @@
     {
       "name": "coords_1",
       "shortLabel": "UMAP, Harmony on sample batch",
-      "md5": "b18ec6e94a",
+      "md5": "21da207f4f",
       "gzip": true,
       "minX": -6.558633,
       "maxX": 12.2474375,
@@ -471,6 +471,6 @@
   "dotplotCache": "dotplotCache.json",
   "name": "good2022",
   "firstBuildTime": "2026-12-09T06:07:17.537456",
-  "lastBuildTime": "2026-12-09T06:07:17.537468",
-  "md5": "e7ef6aa8d9"
+  "lastBuildTime": "2026-12-09T06:20:36.276185",
+  "md5": "fff8018935"
 }
